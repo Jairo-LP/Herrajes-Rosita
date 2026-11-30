@@ -38,13 +38,13 @@ const products = [
     isNew: true },
 
   { id: 7, name: 'Super Magic', 
-    category: 'Herraduras', 
+    category: 'Accesorios de Cocina', 
     img: 'imgcat/sm.jpg',
     //price: 14.5, 
     note: 'Cierre silencioso', isNew: true },
 
   { id: 8, name: 'Cesta Giratoria', 
-    category: 'Bisagras',
+    category: 'Accesorios de Cocina',
     //price: 27.9, 
     img: 'imgcat/cesta.jpg',
 
@@ -789,7 +789,7 @@ const productCarousel = createCarousel({
         <h3>${product.name}</h3>
         <p>${product.note}</p>
         <div class="carousel-foot">
-          <span class="price-now">${formatPrice(product.price)}</span>
+          
           <button class="btn btn-primary" type="button" data-tab-go="catalogo">Ver en el catálogo</button>
         </div>
       </div>
@@ -834,7 +834,7 @@ const branches = [
     name: 'Sucursal 3',
     address: 'La Floresta N24b, Madrid E14-21 y Lugo',
     address2: '0959445170',
-    image: 'ImgSucursales/logo.jpg',
+    image: 'ImgSucursales/Floresta.jpg',
     map: 'https://maps.app.goo.gl/BuFEehruW4F3MazTA',
   },
 ].map((branch) => ({
