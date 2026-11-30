@@ -367,7 +367,9 @@ const products = [
     category: 'Accesorios de Dormitorio',
     price: 299.9,
     img: 'imgcat/joyeroperla.jpg',
-    note: 'Aluminio y Gamusa' }
+    note: 'Aluminio y Gamusa' },
+
+  
 
 ]
 const priceFormatter = new Intl.NumberFormat('es-EC', {
