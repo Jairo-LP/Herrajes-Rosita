@@ -2,13 +2,14 @@
 const products = [
   { id: 1, name: 'Lavabo',
     category: 'Accesorios de Cocina', 
+    price: 8.5, 
     note: 'Acabado en acero inoxidable 304',
     img: 'imgcat/lavabo.jpg',
     icon: 'lavabo' },
 
   { id: 2, name: 'Despensa de Cierre Lento', 
     category: 'Accesorios de Cocina', 
-    //price: 3.25, oldPrice: 4.5, 
+    price: 3.25, 
     img: 'imgcat/dcl.jpg',
     note: 'Ancho: 385mm',
     note:'Profundidad: 530mm',
@@ -17,18 +18,18 @@ const products = [
   { id: 3, name: 'Columna Extraible', 
     category: 'Accesorios de Cocina', 
     img: 'imgcat/ce.jpg',
-    //price: 49.9, oldPrice: 65, 
+    price: 49.9, 
     note: 'Tres puntos de anclaje' },
 
   { id: 4, name: 'Despensa de Lujo de cierre lento', 
     category: 'Accesorios de Cocina', 
-    //price: 18.75, oldPrice: 24.99, 
+    price: 18.75, 
     img: 'imgcat/dl.jpg',
     note: 'Acabado negro mate' },
 
   { id: 5, name: 'Esquinero Magic cierre lento', 
     category: 'Accesorios de Cocina', 
-    //price: 6.9, oldPrice: 9.5, 
+    price: 6.9, 
     img: 'imgcat/esquineros.jpg',
     note: '50 unidades · acero zincado' },
 
@@ -53,593 +54,321 @@ const products = [
 
   { id: 9, name: 'Despensa Abatible', 
     category: 'Accesorios de Cocina', 
-    //price: 72,
-    img: 'imgcat/dab.png',
+    price: 72,
+    img: 'imgcat/dab.jpg',
     note: 'Modulo Bajo',
      isNew: true },
 
   { id: 10, name: 'Cesta Extraible Lateral', 
     category: 'Accesorios de Cocina', 
-    //img: 'imgcat/cel.png',
-    note: 'Acero inoxidable satinado' },
+    img: 'imgcat/cel.jpg',
+    price: 11.2, note: 'Acero inoxidable satinado' },
 
   { id: 11, name: 'Cesta Portabotellas', 
     category: 'Accesorios de Cocina', 
-    //img: 'imgcat/cpb.png',
+    img: 'imgcat/cpb.jpg',
+    price: 5.4, 
     note: 'Protege paredes y puertas' },
 
   { id: 12, name: 'Cesta Multiusos', 
     category: 'Accesorios de Cocina', 
-    //price: 22.3, 
-    img: 'imgcat/cmu.png',
+    price: 22.3, 
+    img: 'imgcat/cmu.jpg',
     note: 'Arco templado · 50 mm' },
 
   { id: 13, name: 'Cesto de Cierre Lento', 
     category: 'Accesorios de Cocina', 
-    //price: 9.99, 
-    img: 'imgcat/cc.png',
+    price: 9.99, 
+    img: 'imgcat/cc.jpg',
     note: 'Hierro forjado · 3 ganchos' },
 
   { id: 14, name: 'Cesto Dos Niveles', 
     category: 'Accesorios de Cocina', 
-    //price: 13.6, 
-    img: 'imgcat/cdn.png',
+    price: 13.6, 
+    img: 'imgcat/cdn.jpg',
     note: 'Latón pulido · roseta 50 mm' },
 
   { id: 15, name: 'Lumbrero', 
     category: 'Accesorios de Cocina', 
-    //price: 7.8, 
-    img: 'imgcat/lumbrero.png',
+    price: 7.8, 
+    img: 'imgcat/lumbrero.jpg',
     note: 'Par de bisagras · 3 pulgadas' },
 
   { id: 16, name: 'Condimentero PortaPlatos', 
     category: 'Accesorios de Cocina', 
-    //price: 12.4, 
-    img: 'imgcat/cpp.png',
+    price: 12.4, 
+    img: 'imgcat/cpp.jpg',
     note: 'Estilo rústico envejecido' },
 
   { id: 17, name: 'Cesta de cierre lento', 
     category: 'Accesorios de Cocina', 
-    //price: 15.9, 
-    img: 'imgcat/ca.png',
+    price: 15.9, 
+    img: 'imgcat/ca.jpg',
     note: 'Acero inoxidable satinado' },
 
   { id: 18, name: 'Cesta de cierre lento en U', 
     category: 'Accesorios de Cocina', 
-    //price: 19.9, 
-    img: 'imgcat/clu.png',
+    price: 19.9, 
+    img: 'imgcat/clu.jpg',
     note: 'Acero inoxidable satinado' },
   
   { id: 19, name: 'Basuero Simple',
     category: 'Basureros de Cocina',
-    //price: 12.5,
-    img: 'imgcat/basurero.png',
+    price: 12.5,
+    img: 'imgcat/basurero.jpg',
     note: 'Material resistente y fácil de limpiar' },
 
   { id: 20, name: 'Basuero Doble',
     category: 'Basureros de Cocina',
-    //price: 18.75,
-    img: 'imgcat/bd.png',
+    price: 18.75,
+    img: 'imgcat/bd.jpg',
     note: 'Diseño moderno y funcional' },
 
   { id: 21, name: 'Basuero Doble Premium',
     category: 'Basureros de Cocina',
-    //price: 24.99,
-    img: 'imgcat/basdp.png',
+    price: 24.99,
+    img: 'imgcat/basdp.jpg',
     note: 'Material de alta calidad y acabado premium' },
 
   { id: 22, name: 'Basuero Doble con Tapa',
     category: 'Basureros de Cocina',
-    //price: 22.5,
-    img: 'imgcat/bdt.png',
+    price: 22.5,
+    img: 'imgcat/bdt.jpg',
     note: 'Diseño moderno y funcional' },
 
   { id: 23, name: 'Cesta Abatible Ajustable',
     category: 'Accesorios de Mueble Alto',
-    //price: 29.99,
-    img: 'imgcat/caa.png',
+    price: 29.99,
+    img: 'imgcat/caa.jpg',
     note: 'Ajustable a diferentes tamaños de gabinetes' },
 
   { id: 24, name: 'Bandeja de Platos',
     category: 'Accesorios de Mueble Alto',
-    //price: 14.5,
-    img: 'imgcat/bdplatos.png',
+    price: 14.5,
+    img: 'imgcat/bdplatos.jpg',
     note: 'Diseño elegante y funcional' },
   
   { id: 25, name: 'Accesorio Abrir Cierre Lento',
     category: 'Accesorios',
-    //price: 19.9,
-    img: 'imgcat/aacl.png',
+    price: 19.9,
+    img: 'imgcat/aacl.jpg',
     note: 'Acabado: Cromado' },
   
   {id: 26, name: 'Avento Cierre Lento',
     category: 'Accesorios',
-    //price: 27.9,
-    img: 'imgcat/avcl.png',
+    price: 27.9,
+    img: 'imgcat/avcl.jpg',
     note: 'Acabado: plastico' },
 
   { id: 27, name: 'Avento Puerta Doble',
     category: 'Accesorios',
-    //price: 49.9,
-    img: 'imgcat/avpd.png',
+    price: 49.9,
+    img: 'imgcat/avpd.jpg',
     note: 'Acabado: Plastico' },
 
   { id: 28, name: 'Avento Puerta Simple',
     category: 'Accesorios',
-    //price: 39.9,
-    img: 'imgcat/avps.png',
+    price: 39.9,
+    img: 'imgcat/avps.jpg',
     note: 'Acabado: Plastico' },
 
   { id: 29, name: 'Avento Emportable',
     category: 'Accesorios',
-    //price: 59.9,
-    img: 'imgcat/ave.png',
+    price: 59.9,
+    img: 'imgcat/ave.jpg',
     note: 'Acabado: Negro Mate' },
 
   { id: 30, name: 'Escurridor Exterior',
     category: 'Accesorios',
-    //price: 24.9,
-    img: 'imgcat/ese.png',
+    price: 24.9,
+    img: 'imgcat/ese.jpg',
     note: 'Acabado: Cromado' },
   
   { id: 31, name: 'Accesorio SS-304',
     category: 'Accesorios',
-    //price: 19.9,
-    img: 'imgcat/ass304.png',
+    price: 19.9,
+    img: 'imgcat/ass304.jpg',
     note: 'Acero inoxidable' },
 
   { id: 32, name: 'Tuvo de Acero Inoxidable',
     category: 'Accesorios',
-    //price: 29.9,
-    img: 'imgcat/tai.png',
+    price: 29.9,
+    img: 'imgcat/tai.jpg',
     note: 'Acero inoxidable' },
 
   { id: 33, name: 'Porta Cubiertos',
     category: 'Accesorios',
-    //price: 14.9,
-    img: 'imgcat/pc.png',
+    price: 14.9,
+    img: 'imgcat/pc.jpg',
     note: 'Material resistente y fácil de limpiar' },
 
   { id: 34, name: 'Torre Space Extraible',
     category: 'Línea Premium',
-    //price: 39.9,
-    img: 'imgcat/tosex.png',
+    price: 39.9,
+    img: 'imgcat/tosex.jpg',
     note: 'Diseño moderno y funcional' },
 
   { id: 35, name: 'Torre Extraible',
     category: 'Línea Premium',
-    //price: 49.9,
-    img: 'imgcat/tex.png',
+    price: 49.9,
+    img: 'imgcat/tex.jpg',
     note: 'Aluminio Antideslizante' },
 
   { id: 36, name: 'Platero',
     category: 'Línea Premium',
-    //price: 59.9,
-    img: 'imgcat/platero.png',
+    price: 59.9,
+    img: 'imgcat/platero.jpg',
     note: 'Aluminio y Vidriox' },
 
   { id: 37, name: 'Ollero',
     category: 'Línea Premium',
-    //price: 69.9,
-    img: 'imgcat/ollero.png',
+    price: 69.9,
+    img: 'imgcat/ollero.jpg',
     note: 'Aluminio y Vidrio' },
 
   { id: 38, name: 'Condimentero Lateral',
     category: 'Línea Premium',
-    //price: 79.9,
-    img: 'imgcat/condl.png',
+    price: 79.9,
+    img: 'imgcat/condl.jpg',
     note: 'Acero Inoxidable y Vidrio' },
 
   { id: 39, name: 'Condimentero Central',
     category: 'Línea Premium',
-    //price: 89.9,
-    img: 'imgcat/condc.png',
+    price: 89.9,
+    img: 'imgcat/condc.jpg',
     note: 'Acero Inoxidable y Vidrio' },
 
   { id: 40, name: 'Despensa Abatible',
     category: 'Línea Premium',
-    //price: 99.9,
-    img: 'imgcat/desabat.png',
+    price: 99.9,
+    img: 'imgcat/desabat.jpg',
     note: 'Aluminio Antideslizante' },
 
   { id: 41, name: 'Magic Corner (derecho)',
     category: 'Línea Premium',
-    //price: 109.9,
-    img: 'imgcat/mcd.png',
+    price: 109.9,
+    img: 'imgcat/mcd.jpg',
     note: 'Aluminio y Vidrio' },
 
   { id: 42, name: 'Magic Corner (izquierdo)',
     category: 'Línea Premium',
-    //img: 'imgcat/mci.png',
+    price: 109.9,
+    img: 'imgcat/mci.jpg',
     note: 'Aluminio y Vidrio' },
 
   { id: 43, name: 'Super Magic Corner (De Vidrio)',
     category: 'Línea Premium',
-    //price: 119.9,
-    img: 'imgcat/supmc.png',
+    price: 119.9,
+    img: 'imgcat/supmc.jpg',
     note: 'Aluminio y Vidrio' },
 
   { id: 44, name: 'Cesta Abtible (aluminio)',
     category: 'Línea Premium',
-    //price: 129.9,
-    img: 'imgcat/cestaabt.png',
+    price: 129.9,
+    img: 'imgcat/cestaabt.jpg',
     note: 'Aluminio y Vidrio' }, 
 
   { id: 45, name: 'Porta Copas',
     category: 'Línea Premium',
-    //price: 139.9,
-    img: 'imgcat/portacopas.png',
+    price: 139.9,
+    img: 'imgcat/portacopas.jpg',
     note: 'Aluminio y Vidrio' },
 
   { id: 46, name: 'Columna Extraible (de Vidrio)',
     category: 'Línea Premium',
-    //price: 149.9,
-    img: 'imgcat/colexvr.png',
+    price: 149.9,
+    img: 'imgcat/colexvr.jpg',
     note: 'Aluminio y Vidrio' },
 
   { id: 47, name: 'Despensa Abatible (de Vidrio)',
     category: 'Línea Premium',
-    //price: 159.9,
-    img: 'imgcat/desabatv.png',
+    price: 159.9,
+    img: 'imgcat/desabatv.jpg',
     note: 'Aluminio y Vidrio' },
 
   { id: 48, name: 'Cesta Abatible (de Vidrio)',
     category: 'Línea Premium',
-    //price: 169.9,
-    img: 'imgcat/cestaabtv.png',
+    price: 169.9,
+    img: 'imgcat/cestaabtv.jpg',
     note: 'Aluminio y Vidrio' },
 
   { id: 49, name: 'Riel Cajon S',
     category: 'Línea Premium',
-    //price: 179.9,
-    img: 'imgcat/rielcajon.png',
+    price: 179.9,
+    img: 'imgcat/rielcajon.jpg',
     note: 'Metal y Vidrio' },
 
   {id: 50, name: 'Riel Cajon L',
     category: 'Línea Premium',
-    //price: 189.9,
-    img: 'imgcat/rielcajonl.png',
+    price: 189.9,
+    img: 'imgcat/rielcajonl.jpg',
     note: 'Metal y Vidrio' },
 
   {id: 51, name: 'Dream Box S Front',
     category: 'Línea Premium',
-    //price: 199.9,
-    img: 'imgcat/dreamboxs.png',
+    price: 199.9,
+    img: 'imgcat/dreamboxs.jpg',
     note: 'Aluminio y Vidrio' },
 
   {id: 52, name: 'Dream Box L Front',
     category: 'Línea Premium',
-    //price: 209.9,
-    img: 'imgcat/dreamboxl.png',
+    price: 209.9,
+    img: 'imgcat/dreamboxl.jpg',
     note: 'Aluminio y Vidrio' },
 
   {id: 53, name: 'Riel Sincronizada',
     category: 'Línea Premium',
-    //price: 219.9,
-    img: 'imgcat/rielsincronizada.png',
+    price: 219.9,
+    img: 'imgcat/rielsincronizada.jpg',
     note: 'Push Open y Soft Close' },
     //ACCESORIOS DE DORMITORIO
   {id: 54, name: 'Soporte Abatible',
     category: 'Accesorios de Dormitorio',
-    //price: 229.9,
-    img: 'imgcat/soporteabatible.png',
+    price: 229.9,
+    img: 'imgcat/soporteabatible.jpg',
     note: 'Aluminio y Vidrio' },
 
   {id: 55, name: 'Esquinero Alfa Giratorio',
     category: 'Accesorios de Dormitorio',
-    //price: 239.9,
-    img: 'imgcat/esquinerogiratorio.png',
+    price: 239.9,
+    img: 'imgcat/esquinerogiratorio.jpg',
     note: 'Aluminio' },
 
   {id: 56, name: 'Soporte Extraible de Armadores',
     category: 'Accesorios de Dormitorio',
-    //price: 249.9,
-    img: 'imgcat/soporteextraible.png',
+    price: 249.9,
+    img: 'imgcat/soporteextraible.jpg',
     note: 'Aluminio' },
 
   {id: 57, name: 'Colgador Doble para Pantalones',
     category: 'Accesorios de Dormitorio',
-    //price: 259.9,
-    img: 'imgcat/colgadordoble.png',
+    price: 259.9,
+    img: 'imgcat/colgadordoble.jpg',
     note: 'Aluminio'},
 
   {id: 58, name: 'Colgador Simple para Pantalones',
     category: 'Accesorios de Dormitorio',
-    //price: 269.9,
-    img: 'imgcat/colgadorsimple.png',
+    price: 269.9,
+    img: 'imgcat/colgadorsimple.jpg',
     note: 'Aluminio'},
 
   {id: 59, name: 'Cesta Extraible Para Closet (Alambre)',
     category: 'Accesorios de Dormitorio',
-    //price: 279.9
-    img: 'imgcat/cestaextraible.png',
+    price: 279.9,
+    img: 'imgcat/cestaextraible.jpg',
     note: 'Aluminio'},
 
   {id: 60, name: 'Porta Pantalones Extraible',
     category: 'Accesorios de Dormitorio',
-    //price: 289.9,
-    img: 'imgcat/portapantalones.png',
+    price: 289.9,
+    img: 'imgcat/portapantalones.jpg',
     note: 'Aluminio'},
 
   {id: 61, name: 'Joyero Perla',
     category: 'Accesorios de Dormitorio',
-    //price: 299.9,
-    img: 'imgcat/joyeroperla.png',
-    note: 'Aluminio y Gamusa' },
-
-  {
-    id: 62,
-    "name": "Tiradera AB",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 11540-AB (96mm), 11540-128-AB (128mm) · Forma: Rectangular / Material: Zamac / Espesor: 20mm",
-    "img": "imgcat/cat_04_1.jpg"
-  },
-  {
-    "id": 63,
-    "name": "Tiradera Recta SN",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 11540-SN (96mm), 11540-128-SN (128mm) · Forma: Rectangular / Material: Zamac / Espesor: 20mm",
-    "img": "imgcat/cat_04_2.jpg"
-  },
-  {
-    "id": 64,
-    "name": "Tiradera Curva SN",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 11600-96 (96mm), 11600-128 (128mm) · Forma: Ovalada / Material: Zamac / Espesor: 11mm",
-    "img": "imgcat/cat_04_3.jpg"
-  },
-  {
-    "id": 65,
-    "name": "Tiradera Aluminio",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 12591-SN (96mm) · Forma: Rectangular / Material: Aluminio / Espesor: 38mm",
-    "img": "imgcat/cat_04_4.jpg"
-  },
-  {
-    "id": 66,
-    "name": "Tiradera con Diseño AB",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 11642 (105mm) · Forma: Ovalada / Material: Zamac / Espesor: 10mm",
-    "img": "imgcat/cat_04_5.jpg"
-  },
-  {
-    "id": 67,
-    "name": "Tiradera Concha",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 11871-SN (64mm), 11871-SN-96 (96mm) · Forma: Concha / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_04_6.jpg"
-  },
-  {
-    "id": 68,
-    "name": "Tiradera Concha BK",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 11871-BK (64mm), 11871-BK-96 (96mm) · Forma: Concha / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_04_7.jpg"
-  },
-  {
-    "id": 69,
-    "name": "Tiradera Embutido 12595-AB",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 12595-AB (76mm) · Forma: Elipse / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_05_1.jpg"
-  },
-  {
-    "id": 70,
-    "name": "Tiradera Embutido 12594-AB",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 12594-AB (76mm) · Forma: Elipse / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_05_2.jpg"
-  },
-  {
-    "id": 71,
-    "name": "Tiradera Embutido 12594-SN",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 12594-SN (76mm) · Forma: Elipse / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_05_3.jpg"
-  },
-  {
-    "id": 72,
-    "name": "Tiradera Embutido 12595-SN",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 12595-SN (76mm) · Forma: Elipse / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_05_4.jpg"
-  },
-  {
-    "id": 73,
-    "name": "Tiradera Media Luna 1915-96",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 1915-96 (96mm), 1915-128 (128mm) · Forma: Media Luna / Material: Zamac / Espesor: 6mm",
-    "img": "imgcat/cat_05_5.jpg"
-  },
-  {
-    "id": 74,
-    "name": "Tiradera Media Luna T832-96",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. T832-96 (96mm), T832-128 (128mm), T832-160 (160mm)",
-    "img": "imgcat/cat_05_6.jpg"
-  },
-  {
-    "id": 75,
-    "name": "Tiradera Recta",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 2813-32 (32mm), 2813-64 (64mm), 2813-96 (96mm)",
-    "img": "imgcat/cat_05_7.jpg"
-  },
-  {
-    "id": 76,
-    "name": "Tiradera en Forma de T",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 13050-T-10 (40mm), 13050-T-12 (50mm)",
-    "img": "imgcat/cat_05_8.jpg"
-  },
-  {
-    "id": 77,
-    "name": "Tiradera en L",
-    "category": "Tiraderas y Manijas",
-    "note": "4 referencias · Cód. T333-96 a T333-192",
-    "img": "imgcat/cat_06_1.jpg"
-  },
-  {
-    "id": 78,
-    "name": "Tiradera SN",
-    "category": "Tiraderas y Manijas",
-    "note": "7 referencias · Cód. 11055-96 a 11055-320 · Espesor: 12mm",
-    "img": "imgcat/cat_06_2.jpg"
-  },
-  {
-    "id": 79,
-    "name": "Tiradera con Diseño",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. T611-96 (96mm)",
-    "img": "imgcat/cat_06_3.jpg"
-  },
-  {
-    "id": 80,
-    "name": "Tiradera Delgada Pesada",
-    "category": "Tiraderas y Manijas",
-    "note": "12 referencias · Cód. 13050-10-64 a 13050-10-500 · Forma: Tubular / Material: Hierro / Espesor: 10mm",
-    "img": "imgcat/cat_06_4.jpg"
-  },
-  {
-    "id": 81,
-    "name": "Liviana Delgada 10MM",
-    "category": "Tiraderas y Manijas",
-    "note": "9 referencias · Cód. 13050-10-SS-64 a 13050-10-SS-320",
-    "img": "imgcat/cat_07_1.jpg"
-  },
-  {
-    "id": 82,
-    "name": "Tubular Liviana 12MM",
-    "category": "Tiraderas y Manijas",
-    "note": "9 referencias · Cód. 13050-SS-64 a 13050-SS-320",
-    "img": "imgcat/cat_07_2.jpg"
-  },
-  {
-    "id": 83,
-    "name": "Tubular Sólida 12MM",
-    "category": "Tiraderas y Manijas",
-    "note": "14 referencias · Cód. 13050-64 a 13050-750",
-    "img": "imgcat/cat_07_3.jpg"
-  },
-  {
-    "id": 84,
-    "name": "Tubular Negra 13050-10-64-BK",
-    "category": "Tiraderas y Manijas",
-    "note": "10 referencias · Cód. 13050-10-64-BK a 13050-10-320-BK",
-    "img": "imgcat/cat_08_1.jpg"
-  },
-  {
-    "id": 85,
-    "name": "Tiradera BK",
-    "category": "Tiraderas y Manijas",
-    "note": "5 referencias · Cód. 11055-BK-96 a 11055-BK-224",
-    "img": "imgcat/cat_08_2.jpg"
-  },
-  {
-    "id": 86,
-    "name": "Tubular Negra 13050-64-BK",
-    "category": "Tiraderas y Manijas",
-    "note": "12 referencias · Cód. 13050-64-BK a 13050-400-BK",
-    "img": "imgcat/cat_08_3.jpg"
-  },
-  {
-    "id": 87,
-    "name": "Tiradera T555",
-    "category": "Tiraderas y Manijas",
-    "note": "4 referencias · Cód. T555-96 a T555-192",
-    "img": "imgcat/cat_08_4.jpg"
-  },
-  {
-    "id": 88,
-    "name": "Tiradera 13050",
-    "category": "Tiraderas y Manijas",
-    "note": "9 referencias · Cód. 13050-SS-64-BK a 13050-SS-320-BK · Forma: Tubular / Color: Negro",
-    "img": "imgcat/cat_09_1.jpg"
-  },
-  {
-    "id": 89,
-    "name": "Tiradera 1801",
-    "category": "Tiraderas y Manijas",
-    "note": "7 referencias · Cód. 1801-96 a 1801-320 · Forma: Recta / Color: Satinado",
-    "img": "imgcat/cat_09_2.jpg"
-  },
-  {
-    "id": 90,
-    "name": "Tiradera 1802 1802-SS-96-BK",
-    "category": "Tiraderas y Manijas",
-    "note": "5 referencias · Cód. 1802-SS-96-BK a 1802-SS-224-BK · Forma: Recta / Material: Inox / Espesor: 14mm",
-    "img": "imgcat/cat_09_3.jpg"
-  },
-  {
-    "id": 91,
-    "name": "Tiradera 1802 1802-96",
-    "category": "Tiraderas y Manijas",
-    "note": "7 referencias · Cód. 1802-96 a 1802-320 · Forma: Recta / Material: Hierro / Color: Satinado",
-    "img": "imgcat/cat_10_1.jpg"
-  },
-  {
-    "id": 92,
-    "name": "Tiradera 13059",
-    "category": "Tiraderas y Manijas",
-    "note": "7 referencias · Cód. 13569-96 a 13569-320 · Forma: Recta / Color: Satinado",
-    "img": "imgcat/cat_10_2.jpg"
-  },
-  {
-    "id": 93,
-    "name": "Tiradera 13051",
-    "category": "Tiraderas y Manijas",
-    "note": "7 referencias · Cód. 13051-64 a 13051-256 · Forma: Recta / Color: Satinado",
-    "img": "imgcat/cat_10_3.jpg"
-  },
-  {
-    "id": 94,
-    "name": "Tiradera 13051 BK",
-    "category": "Tiraderas y Manijas",
-    "note": "5 referencias · Cód. 13051-SS-96-BK a 13051-SS-224-BK · Forma: Recta / Material: Inox / Espesor: 12mm",
-    "img": "imgcat/cat_10_4.jpg"
-  },
-  {
-    "id": 95,
-    "name": "Botón B2016",
-    "category": "Botones",
-    "note": "Cód. B2016 (HAH: 20x16mm) · Forma: Rectangular / Color: Satinado",
-    "img": "imgcat/cat_12_1.jpg"
-  },
-  {
-    "id": 96,
-    "name": "Botón B3838-SN",
-    "category": "Botones",
-    "note": "Cód. B3838-SN (HAH: 38x38mm) · Forma: Cuadrada / Color: Satinado",
-    "img": "imgcat/cat_12_2.jpg"
-  },
-  {
-    "id": 97,
-    "name": "Botón 21540 21540-SN",
-    "category": "Botones",
-    "note": "Cód. 21540-SN (Medidas: 2cm x 2cm) · Forma: Cuadrada / Color: Satinado / Material: Zinc.",
-    "img": "imgcat/cat_12_3.jpg"
-  },
-  {
-    "id": 98,
-    "name": "Botón 21540 21540",
-    "category": "Botones",
-    "note": "Cód. 21540 (Medidas: 2cm x 2cm), 21870-SN (26x19mm) · Forma: Cuadrada / Color: Satinado / Material: Zinc Alloy",
-    "img": "imgcat/cat_12_4.jpg"
-  },
-  {
-    "id": 99,
-    "name": "Botón 21870",
-    "category": "Botones",
-    "note": "Cód. 21870-SN (26x19mm) · Forma: Cuadrada / Color: Satinado / Material: Zinc Alloy",
-    "img": "imgcat/cat_12_5.jpg"
-  },
-  {
-    "id": 100,
-    "name": "Botón 2504",
-    "category": "Botones",
-    "note": "Cód. 2504-SN (28mm)",
-    "img": "imgcat/cat_13_1.jpg"
-  }
+    price: 299.9,
+    img: 'imgcat/joyeroperla.jpg',
+    note: 'Aluminio y Gamusa' }
 
 ]
 const priceFormatter = new Intl.NumberFormat('es-EC', {
@@ -664,9 +393,6 @@ function cardTemplate(product) {
   let badge = '';
   if (product.isNew) {
     badge = '<span class="badge badge-new">Nuevo</span>';
-  } else if (product.oldPrice) {
-    const discount = Math.round((1 - product.price / product.oldPrice) * 100);
-    badge = `<span class="badge badge-promo">-${discount}%</span>`;
   }
 
   return `
@@ -680,6 +406,9 @@ function cardTemplate(product) {
         <h3 class="product-name">${product.name}</h3>
         <p class="product-note">${product.note}</p>
         <div class="product-foot">
+          <div class="price">
+            <span class="price-now">${formatPrice(product.price)}</span>
+          </div>
         </div>
       </div>
     </article>
@@ -773,6 +502,219 @@ document.getElementById('clearFilters').addEventListener('click', () => {
 
 renderCatalog();
 
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+function createCarousel({ root, track, dots, prev, next, items, label, slide, interval }) {
+  let index = 0;
+  let timer = null;
+  let touchStartX = null;
+
+  dots.innerHTML = items
+    .map((item, position) => `<button class="carousel-dot" type="button" data-index="${position}" aria-label="Mostrar ${label(item)}"></button>`)
+    .join('');
+
+  function render() {
+    track.innerHTML = slide(items[index], index, items.length);
+    dots.querySelectorAll('.carousel-dot').forEach((dot, position) => {
+      if (position === index) {
+        dot.setAttribute('aria-current', 'true');
+      } else {
+        dot.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  function show(position) {
+    index = (position + items.length) % items.length;
+    render();
+  }
+
+  function stop() {
+    if (timer === null) return;
+    clearInterval(timer);
+    timer = null;
+  }
+
+  function start() {
+    if (timer !== null || reduceMotion.matches) return;
+    timer = setInterval(() => show(index + 1), interval);
+  }
+
+  function restart() {
+    stop();
+    start();
+  }
+
+  function resume() {
+    if (!root.matches(':hover') && !root.contains(document.activeElement)) start();
+  }
+
+  prev.addEventListener('click', () => {
+    show(index - 1);
+    restart();
+  });
+
+  next.addEventListener('click', () => {
+    show(index + 1);
+    restart();
+  });
+
+  dots.addEventListener('click', (event) => {
+    const dot = event.target.closest('.carousel-dot');
+    if (!dot) return;
+    show(Number(dot.dataset.index));
+    restart();
+  });
+
+  root.addEventListener('keydown', (event) => {
+    const moves = { ArrowRight: 1, ArrowLeft: -1 };
+    if (!(event.key in moves)) return;
+    event.preventDefault();
+    show(index + moves[event.key]);
+    restart();
+  });
+
+  root.addEventListener('mouseenter', stop);
+  root.addEventListener('mouseleave', resume);
+  root.addEventListener('focusin', stop);
+  root.addEventListener('focusout', (event) => {
+    if (!root.contains(event.relatedTarget)) setTimeout(resume, 0);
+  });
+
+  root.addEventListener('touchstart', (event) => {
+    touchStartX = event.changedTouches[0].screenX;
+  }, { passive: true });
+
+  root.addEventListener('touchend', (event) => {
+    if (touchStartX === null) return;
+    const delta = event.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(delta) > 40) {
+      show(index + (delta < 0 ? 1 : -1));
+      restart();
+    }
+    touchStartX = null;
+  }, { passive: true });
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stop();
+    else resume();
+  });
+
+  render();
+  start();
+
+  return {
+    items,
+    get index() {
+      return index;
+    },
+  };
+}
+
+const carouselProducts = [...new Map(products.map((product) => [product.category, product])).values()].slice(0, 6);
+const productCarousel = createCarousel({
+  root: document.getElementById('carousel'),
+  track: document.getElementById('carouselTrack'),
+  dots: document.getElementById('carouselDots'),
+  prev: document.getElementById('carouselPrev'),
+  next: document.getElementById('carouselNext'),
+  items: carouselProducts,
+  label: (product) => product.name,
+  interval: 5000,
+  slide: (product, index, total) => `
+    <article class="carousel-slide">
+      <div class="carousel-media">
+        <img src="${product.img}" alt="${product.name}">
+        <span class="carousel-counter">${index + 1} / ${total}</span>
+      </div>
+      <div class="carousel-info">
+        <span class="product-category">${product.category}</span>
+        <h3>${product.name}</h3>
+        <p>${product.note}</p>
+        <div class="carousel-foot">
+          <span class="price-now">${formatPrice(product.price)}</span>
+          <button class="btn btn-primary" type="button" data-tab-go="catalogo">Ver en el catálogo</button>
+        </div>
+      </div>
+    </article>
+  `,
+});
+
+document.getElementById('carouselTrack').addEventListener('click', (event) => {
+  const button = event.target.closest('[data-tab-go]');
+  if (!button) return;
+  const product = productCarousel.items[productCarousel.index];
+  searchInput.value = product.name;
+  categorySelect.value = 'all';
+  sortSelect.value = 'relevance';
+  renderCatalog();
+  switchTab(button.dataset.tabGo);
+});
+
+const branches = [
+  {
+    name: 'Matriz',
+    address: 'Av. Mariscal Sucre y Carancqui, Local 1',
+    address2: '0982441399',
+    image: 'ImgSucursales/Magdalena.jpg',
+    map: 'https://maps.app.goo.gl/hhgFxztEF9j22GHK7',
+  },
+  {
+    name: 'Sucursal 1',
+    address: 'La Bretaña, Av. Pedro Vicente y La Cocha',
+    address2: '0960758920',
+    image: 'ImgSucursales/Bretaña.jpg',
+    map: 'https://maps.app.goo.gl/L6wbarswuFd9Bnmw6',
+  },
+  {
+    name: 'Sucursal 2',
+    address: 'Guamani, Av Pedro Vicente M. y S64 Patricio Romero',
+    address2: '0960758964',
+    image: 'ImgSucursales/Guamani.jpg',
+    map: 'https://maps.app.goo.gl/sokw4p3P1anDVnAH8',
+  },
+  {
+    name: 'Sucursal 3',
+    address: 'La Floresta N24b, Madrid E14-21 y Lugo',
+    address2: '0959445170',
+    image: 'ImgSucursales/logo.jpg',
+    map: 'https://maps.app.goo.gl/BuFEehruW4F3MazTA',
+  },
+].map((branch) => ({
+  image: 'imgcat/placeholder.jpg',
+  phoneHref: `tel:+593${branch.address2.slice(1)}`,
+  ...branch,
+}));
+
+createCarousel({
+  root: document.getElementById('branchCarousel'),
+  track: document.getElementById('branchTrack'),
+  dots: document.getElementById('branchDots'),
+  prev: document.getElementById('branchPrev'),
+  next: document.getElementById('branchNext'),
+  items: branches,
+  label: (branch) => branch.name,
+  interval: 6000,
+  slide: (branch, index, total) => `
+    <article class="carousel-slide branch-slide">
+      <div class="branch-photo">
+        <img src="${branch.image}" alt="Foto del establecimiento: ${branch.name}">
+        <span class="branch-photo-hint">Foto del establecimiento</span>
+        <span class="carousel-counter">${index + 1} / ${total}</span>
+      </div>
+      <div class="carousel-info">
+        <span class="product-category">Dirección</span>
+        <h3>${branch.name}</h3>
+        <p>${branch.address}</p>
+        <p class="branch-phone"><a href="${branch.phoneHref}">${branch.address2}</a></p>
+        <div class="carousel-foot">
+          <a class="btn btn-primary" href="${branch.map}" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+        </div>
+      </div>
+    </article>
+  `,
+});
+
 const chatLauncher = document.getElementById('chatLauncher');
 const chatPanel = document.getElementById('chatPanel');
 const closeChatBtn = document.getElementById('closeChat');
@@ -781,54 +723,47 @@ const chatQuick = document.getElementById('chatQuick');
 const chatForm = document.getElementById('chatForm');
 const chatInput = document.getElementById('chatInput');
 
-const defaultSuggestions = ['Ver promociones', 'Ver catálogo', 'Horario', 'Precios'];
+const defaultSuggestions = ['Ver catálogo', 'Horario', 'Precios'];
 let chatStarted = false;
 
 //CHATBOT RULES
 
 const chatRules = [
   {
-    keywords: ['promocion', 'promociones', 'oferta', 'ofertas', 'descuento', 'descuentos', 'rebaja', 'rebajas'],
-    reply:
-      'Tenemos ofertas activas con hasta 30% de descuento en herraduras decorativas, bisagras de acero y cerraduras multipunto. Puedes verlas en la pestaña Catálogo.',
-    suggestions: ['Ver catálogo', 'Horario', 'Precios'],
-  },
-
-  {
     keywords: ['bisagra', 'bisagras'],
     reply:
       'Tenemos bisagras de acero inoxidable desde $3,25, bisagras de libro desde $7,80 y bisagras hidráulicas desde $27,90. También vendemos kits de tornillos para instalación.',
-    suggestions: ['Ver catálogo', 'Promociones', 'Precios'],
+    suggestions: ['Ver catálogo', 'Precios', 'Garantía'],
   },
   {
     keywords: ['cerradura', 'cerraduras', 'candado', 'candados', 'llave', 'seguridad'],
     reply:
       'En cerraduras tienes opciones desde $22,30 (candado de alta seguridad), la cerradura multipunto a $49,90 y la cerradura electrónica con teclado a $89,99.',
-    suggestions: ['Ver catálogo', 'Promociones', 'Garantía'],
+    suggestions: ['Ver catálogo', 'Garantía', 'Precios'],
   },
   {
     keywords: ['manija', 'manijas', 'picaporte', 'tirador'],
     reply:
-      'Nuestras manijas van desde $13,60 (redonda de latón) y $18,75 (palanca negra mate, en promoción). Todas incluyen tornillos de instalación.',
-    suggestions: ['Ver catálogo', 'Promociones', 'Precios'],
+       'Nuestras manijas van desde $13,60 (redonda de latón) y $18,75 (palanca negra mate). Todas incluyen tornillos de instalación.',
+    suggestions: ['Ver catálogo', 'Precios', 'Garantía'],
   },
   {
     keywords: ['herradura', 'herraduras'],
     reply:
-      'Las herraduras decorativas están desde $8,50 con descuento. También tenemos herradura magnética, de pared vintage y pasadores de embutir. Son ideales para puertas y decoración.',
-    suggestions: ['Ver catálogo', 'Promociones', 'Horario'],
+       'Las herraduras decorativas están desde $8,50. También tenemos herradura magnética, de pared vintage y pasadores de embutir. Son ideales para puertas y decoración.',
+    suggestions: ['Ver catálogo', 'Precios', 'Horario'],
   },
   {
     keywords: ['tornillo', 'tornillos', 'tornilleria'],
     reply:
-      'El kit de 50 tornillos para bisagras cuesta $6,90 (antes $9,50). También contamos con tornillería suelta; dime qué medida necesitas y te asesoramos.',
+       'El kit de 50 tornillos para bisagras cuesta $6,90. También contamos con tornillería suelta; dime qué medida necesitas y te asesoramos.',
     suggestions: ['Ver catálogo', 'Precios', 'Asesor'],
   },
   {
     keywords: ['precio', 'precios', 'cuanto cuesta', 'cuanto vale', 'costo', 'costos', 'valor'],
     reply:
       'Nuestros precios van desde $3,25 hasta $89,99 según el producto. Todos incluyen IVA y tienen garantía de 6 meses. Puedes ver cada precio en la pestaña Catálogo.',
-    suggestions: ['Ver catálogo', 'Promociones', 'Métodos de pago'],
+    suggestions: ['Ver catálogo', 'Garantía', 'Métodos de pago'],
   },
   {
     keywords: ['horario', 'horarios', 'abierto', 'abren', 'cierran', 'atienden', 'atencion'],
@@ -858,7 +793,7 @@ const chatRules = [
     keywords: ['catalogo', 'productos', 'que venden', 'que tienen', 'inventario', 'modelos'],
     reply:
       'En el catálogo encontrarás bisagras, cerraduras, manijas, herraduras decorativas, tornillería y accesorios. Puedes filtrar por categoría, buscar por nombre y ordenar por precio.',
-    suggestions: ['Promociones', 'Precios', 'Horario'],
+    suggestions: ['Precios', 'Horario', 'Garantía'],
     action: 'catalogo',
   },
   {
@@ -870,7 +805,7 @@ const chatRules = [
   {
     keywords: ['hola', 'buenas', 'buenos dias', 'buenas tardes', 'buenas noches', 'que tal', 'saludos', 'hey'],
     reply:
-      '¡Hola! Soy Herra, tu asistente virtual. Puedo ayudarte con productos, precios, promociones y horarios. ¿Qué deseas saber?',
+       '¡Hola! Soy Herra, tu asistente virtual. Puedo ayudarte con productos, precios, horarios y garantías. ¿Qué deseas saber?',
     suggestions: defaultSuggestions,
   },
   {
@@ -881,7 +816,7 @@ const chatRules = [
   {
     keywords: ['adios', 'chao', 'hasta luego', 'nos vemos', 'bye'],
     reply: '¡Hasta pronto! Gracias por visitar Herraduras. Que tengas un buen día.',
-    suggestions: ['Ver promociones', 'Ver catálogo'],
+    suggestions: ['Ver catálogo', 'Horario'],
   },
 ];
 
@@ -955,7 +890,7 @@ function sendChatMessage(rawText) {
     hideTyping();
     const reply = rule
       ? rule.reply
-      : 'No estoy seguro de haber entendido. Puedo ayudarte con horarios, precios, productos y promociones. También puedes pedir hablar con un asesor.';
+      : 'No estoy seguro de haber entendido. Puedo ayudarte con horarios, precios, productos y garantías. También puedes pedir hablar con un asesor.';
     addMessage(reply, 'bot');
     setQuickReplies(rule && rule.suggestions ? rule.suggestions : defaultSuggestions);
 
@@ -973,7 +908,7 @@ function openChat() {
   if (!chatStarted) {
     chatStarted = true;
     addMessage(
-      '¡Hola! Soy Herra, tu asistente virtual de Herraduras. Puedo ayudarte con productos, precios, horarios y promociones. ¿Qué necesitas?',
+      '¡Hola! Soy Herra, tu asistente virtual de Herraduras. Puedo ayudarte con productos, precios, horarios y garantías. ¿Qué necesitas?',
       'bot'
     );
     setQuickReplies(defaultSuggestions);
