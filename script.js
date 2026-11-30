@@ -405,9 +405,6 @@ function cardTemplate(product) {
         <h3 class="product-name">${product.name}</h3>
         <p class="product-note">${product.note}</p>
         <div class="product-foot">
-          <div class="price">
-            <span class="price-now">${formatPrice(product.price)}</span>
-          </div>
         </div>
       </div>
     </article>
@@ -676,7 +673,7 @@ const branches = [
     name: 'Sucursal 3',
     address: 'La Floresta N24b, Madrid E14-21 y Lugo',
     address2: '0959445170',
-    image: 'ImgSucursales/logo.jpg',
+    image: 'ImgSucursales/Floresta.jpg',
     map: 'https://maps.app.goo.gl/BuFEehruW4F3MazTA',
   },
 ].map((branch) => ({
