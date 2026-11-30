@@ -11,8 +11,6 @@ const products = [
     category: 'Accesorios de Cocina', 
     price: 3.25, 
     img: 'imgcat/dcl.jpg',
-    note: 'Ancho: 385mm',
-    note:'Profundidad: 530mm',
     note: 'Altura: 1320/1620mm' },
 
   { id: 3, name: 'Columna Extraible', 
@@ -40,13 +38,13 @@ const products = [
     isNew: true },
 
   { id: 7, name: 'Super Magic', 
-    category: 'Herraduras', 
+    category: 'Accesorios de Cocina', 
     img: 'imgcat/sm.jpg',
     //price: 14.5, 
     note: 'Cierre silencioso', isNew: true },
 
   { id: 8, name: 'Cesta Giratoria', 
-    category: 'Bisagras',
+    category: 'Accesorios de Cocina',
     //price: 27.9, 
     img: 'imgcat/cesta.jpg',
 
@@ -78,7 +76,7 @@ const products = [
 
   { id: 13, name: 'Cesto de Cierre Lento', 
     category: 'Accesorios de Cocina', 
-    price: 9.99, 
+    //price: 9.99, 
     img: 'imgcat/cc.jpg',
     note: 'Hierro forjado · 3 ganchos' },
 
@@ -367,8 +365,170 @@ const products = [
   {id: 61, name: 'Joyero Perla',
     category: 'Accesorios de Dormitorio',
     price: 299.9,
-    img: 'imgcat/joyeroperla.jpg',
-    note: 'Aluminio y Gamusa' }
+    img: 'imgcat/joyeroperla.png',
+    note: 'Aluminio y Gamusa' },
+
+  {
+    "id": 62,
+    "name": "Tiradera AB",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Rectangular / Material: Zamac / Espesor: 20mm",
+    "img": "imgcat/cat62.jpg"
+  },
+  {
+    "id": 63,
+    "name": "Tiradera Recta SN",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Rectangular / Material: Zamac / Espesor: 20mm",
+    "img": "imgcat/cat63.jpg"
+  },
+  {
+    "id": 64,
+    "name": "Tiradera Curva SN",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Ovalada / Material: Zamac / Espesor: 11mm",
+    "img": "imgcat/cat64.jpg"
+  },
+  {
+    "id": 65,
+    "name": "Tiradera Aluminio",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Rectangular / Material: Aluminio / Espesor: 38mm",
+    "img": "imgcat/cat65.jpg"
+  },
+  {
+    "id": 66,
+    "name": "Tiradera con Diseño AB",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Ovalada / Material: Zamac / Espesor: 10mm",
+    "img": "imgcat/cat66.jpg"
+  },
+  {
+    "id": 67,
+    "name": "Tiradera Concha",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Concha / Material: Zamac / Espesor: 35mm",
+    "img": "imgcat/cat67.jpg"
+  },
+  {
+    "id": 68,
+    "name": "Tiradera Concha BK",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Concha / Material: Zamac / Espesor: 35mm",
+    "img": "imgcat/cat68.jpg"
+  },
+  {
+    "id": 69,
+    "name": "Tiradera Embutido 12595-AB",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Elipse / Material: Zamac / Espesor: 35mm",
+    "img": "imgcat/cat69.jpg"
+  },
+  {
+    "id": 73,
+    "name": "Tiradera Media Luna 1915-96",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Media Luna / Material: Zamac / Espesor: 6mm",
+    "img": "imgcat/cat73.jpg"
+  },
+  {
+    "id": 75,
+    "name": "Tiradera Recta",
+    "category": "Tiraderas y Manijas",
+    "note": "Cód. 2813-32 (32mm), 2813-64 (64mm), 2813-96 (96mm)",
+    "img": "imgcat/cat75.jpg"
+  },
+  {
+    "id": 76,
+    "name": "Tiradera en Forma de T",
+    "category": "Tiraderas y Manijas",
+    "note": "Cód. 13050-T-10 (40mm), 13050-T-12 (50mm)",
+    "img": "imgcat/cat76.jpg"
+  },
+  {
+    "id": 77,
+    "name": "Tiradera en L",
+    "category": "Tiraderas y Manijas",
+    "note": "4 referencias · Cód. T333-96 a T333-192",
+    "img": "imgcat/cat77.jpg"
+  },
+  {
+    "id": 78,
+    "name": "Tiradera SN",
+    "category": "Tiraderas y Manijas",
+    "note": "7 referencias · Cód. 11055-96 a 11055-320 · Espesor: 12mm",
+    "img": "imgcat/cat78.jpg"
+  },
+  {
+    "id": 79,
+    "name": "Tiradera con Diseño",
+    "category": "Tiraderas y Manijas",
+    "note": "Cód. T611-96 (96mm)",
+    "img": "imgcat/cat79.jpg"
+  },
+  {
+    "id": 81,
+    "name": "Liviana Delgada 10MM",
+    "category": "Tiraderas y Manijas",
+    "note": "9 referencias · Cód. 13050-10-SS-64 a 13050-10-SS-320",
+    "img": "imgcat/cat81.jpg"
+  },
+  {
+    "id": 82,
+    "name": "Tubular Liviana 12MM",
+    "category": "Tiraderas y Manijas",
+    "note": "9 referencias · Cód. 13050-SS-64 a 13050-SS-320",
+    "img": "imgcat/cat82.jpg"
+  },
+  {
+    "id": 83,
+    "name": "Tubular Sólida 12MM",
+    "category": "Tiraderas y Manijas",
+    "note": "14 referencias · Cód. 13050-64 a 13050-750",
+    "img": "imgcat/cat83.jpg"
+  },
+  {
+    "id": 84,
+    "name": "Tubular Negra 13050-10-64-BK",
+    "category": "Tiraderas y Manijas",
+    "note": "10 referencias · Cód. 13050-10-64-BK a 13050-10-320-BK",
+    "img": "imgcat/cat84.jpg"
+  },
+  {
+    "id": 85,
+    "name": "Tiradera BK",
+    "category": "Tiraderas y Manijas",
+    "note": "5 referencias · Cód. 11055-BK-96 a 11055-BK-224",
+    "img": "imgcat/cat85.jpg"
+  },
+  {
+    "id": 86,
+    "name": "Tubular Negra 13050-64-BK",
+    "category": "Tiraderas y Manijas",
+    "note": "12 referencias · Cód. 13050-64-BK a 13050-400-BK",
+    "img": "imgcat/cat86.jpg"
+  },
+  {
+    "id": 87,
+    "name": "Tiradera T555",
+    "category": "Tiraderas y Manijas",
+    "note": "4 referencias · Cód. T555-96 a T555-192",
+    "img": "imgcat/cat87.jpg"
+  },
+  {
+    "id": 88,
+    "name": "Tiradera 13050",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Tubular / Color: Negro",
+    "img": "imgcat/cat88.jpg"
+  },
+  {
+    "id": 89,
+    "name": "Tiradera 1801",
+    "category": "Tiraderas y Manijas",
+    "note": "Forma: Recta / Color: Satinado",
+    "img": "imgcat/cat89.jpg"
+  },
 
 ]
 const priceFormatter = new Intl.NumberFormat('es-EC', {
@@ -406,9 +566,6 @@ function cardTemplate(product) {
         <h3 class="product-name">${product.name}</h3>
         <p class="product-note">${product.note}</p>
         <div class="product-foot">
-          <div class="price">
-            <span class="price-now">${formatPrice(product.price)}</span>
-          </div>
         </div>
       </div>
     </article>
@@ -632,7 +789,7 @@ const productCarousel = createCarousel({
         <h3>${product.name}</h3>
         <p>${product.note}</p>
         <div class="carousel-foot">
-          <span class="price-now">${formatPrice(product.price)}</span>
+          
           <button class="btn btn-primary" type="button" data-tab-go="catalogo">Ver en el catálogo</button>
         </div>
       </div>
@@ -677,7 +834,7 @@ const branches = [
     name: 'Sucursal 3',
     address: 'La Floresta N24b, Madrid E14-21 y Lugo',
     address2: '0959445170',
-    image: 'ImgSucursales/logo.jpg',
+    image: 'ImgSucursales/Floresta.jpg',
     map: 'https://maps.app.goo.gl/BuFEehruW4F3MazTA',
   },
 ].map((branch) => ({
