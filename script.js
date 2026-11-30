@@ -35,18 +35,19 @@ const products = [
 
   { id: 6, name: 'Bandeja Oscilante de Cierre Lento', 
     category: 'Accesorios de Cocina', 
-    price: 89.99, note: 'Clave numérica y tarjeta', 
+    //price: 89.99, note: 'Clave numérica y tarjeta', 
     img: 'imgcat/bandeja.jpg',
     isNew: true },
 
   { id: 7, name: 'Super Magic', 
     category: 'Herraduras', 
     img: 'imgcat/sm.jpg',
-    price: 14.5, 
+    //price: 14.5, 
     note: 'Cierre silencioso', isNew: true },
 
   { id: 8, name: 'Cesta Giratoria', 
-    category: 'Bisagras', price: 27.9, 
+    category: 'Bisagras',
+    //price: 27.9, 
     img: 'imgcat/cesta.jpg',
 
     note: 'Cierre automático suave', isNew: true },
