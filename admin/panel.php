@@ -72,7 +72,7 @@ $products = load_products();
       <input type="hidden" name="id" value="<?= (int)$p['id'] ?>">
       <img src="../<?= htmlspecialchars($p['img']) ?>" width="60" alt="">
       <strong><?= htmlspecialchars($p['name']) ?></strong>
-      Precio: <input name="price" type="number" step="0.01" value="<?= $p['price'] ?>" required>
+      Precio: <input name="price" type="number" step="0.01" value="<?= $p['price'] ?? '' ?>" required>
       Antes: <input name="oldPrice" type="number" step="0.01" value="<?= $p['oldPrice'] ?? '' ?>">
       <input type="file" name="img" accept="image/*">
       <button>Guardar</button>

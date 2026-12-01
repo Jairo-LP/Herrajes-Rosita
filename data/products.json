@@ -4,7 +4,6 @@
     "name": "Lavabo",
     "category": "Accesorios de Cocina",
     "price": 8.5,
-    "oldPrice": 12.99,
     "note": "Acabado en acero inoxidable 304",
     "img": "imgcat/lavabo.jpg",
     "icon": "lavabo"
@@ -14,9 +13,8 @@
     "name": "Despensa de Cierre Lento",
     "category": "Accesorios de Cocina",
     "price": 3.25,
-    "oldPrice": 4.5,
     "img": "imgcat/dcl.jpg",
-    "note": "Ancho: 385mm · Profundidad: 530mm · Altura: 1320/1620mm"
+    "note": "Altura: 1320/1620mm"
   },
   {
     "id": 3,
@@ -24,7 +22,6 @@
     "category": "Accesorios de Cocina",
     "img": "imgcat/ce.jpg",
     "price": 49.9,
-    "oldPrice": 65,
     "note": "Tres puntos de anclaje"
   },
   {
@@ -32,7 +29,6 @@
     "name": "Despensa de Lujo de cierre lento",
     "category": "Accesorios de Cocina",
     "price": 18.75,
-    "oldPrice": 24.99,
     "img": "imgcat/dl.jpg",
     "note": "Acabado negro mate"
   },
@@ -41,7 +37,6 @@
     "name": "Esquinero Magic cierre lento",
     "category": "Accesorios de Cocina",
     "price": 6.9,
-    "oldPrice": 9.5,
     "img": "imgcat/esquineros.jpg",
     "note": "50 unidades · acero zincado"
   },
@@ -57,7 +52,7 @@
   {
     "id": 7,
     "name": "Super Magic",
-    "category": "Herraduras",
+    "category": "Accesorios de Cocina",
     "img": "imgcat/sm.jpg",
     "price": 14.5,
     "note": "Cierre silencioso",
@@ -66,8 +61,7 @@
   {
     "id": 8,
     "name": "Cesta Giratoria",
-    "category": "Bisagras",
-    "price": 27.9,
+    "category": "Accesorios de Cocina",
     "img": "imgcat/cesta.jpg",
     "note": "Cierre automático suave",
     "isNew": true
@@ -77,7 +71,7 @@
     "name": "Despensa Abatible",
     "category": "Accesorios de Cocina",
     "price": 72,
-    "img": "imgcat/dab.png",
+    "img": "imgcat/dab.jpg",
     "note": "Modulo Bajo",
     "isNew": true
   },
@@ -85,7 +79,7 @@
     "id": 10,
     "name": "Cesta Extraible Lateral",
     "category": "Accesorios de Cocina",
-    "img": "imgcat/cel.png",
+    "img": "imgcat/cel.jpg",
     "price": 11.2,
     "note": "Acero inoxidable satinado"
   },
@@ -93,7 +87,7 @@
     "id": 11,
     "name": "Cesta Portabotellas",
     "category": "Accesorios de Cocina",
-    "img": "imgcat/cpb.png",
+    "img": "imgcat/cpb.jpg",
     "price": 5.4,
     "note": "Protege paredes y puertas"
   },
@@ -102,15 +96,14 @@
     "name": "Cesta Multiusos",
     "category": "Accesorios de Cocina",
     "price": 22.3,
-    "img": "imgcat/cmu.png",
+    "img": "imgcat/cmu.jpg",
     "note": "Arco templado · 50 mm"
   },
   {
     "id": 13,
     "name": "Cesto de Cierre Lento",
     "category": "Accesorios de Cocina",
-    "price": 9.99,
-    "img": "imgcat/cc.png",
+    "img": "imgcat/cc.jpg",
     "note": "Hierro forjado · 3 ganchos"
   },
   {
@@ -118,7 +111,7 @@
     "name": "Cesto Dos Niveles",
     "category": "Accesorios de Cocina",
     "price": 13.6,
-    "img": "imgcat/cdn.png",
+    "img": "imgcat/cdn.jpg",
     "note": "Latón pulido · roseta 50 mm"
   },
   {
@@ -126,7 +119,7 @@
     "name": "Lumbrero",
     "category": "Accesorios de Cocina",
     "price": 7.8,
-    "img": "imgcat/lumbrero.png",
+    "img": "imgcat/lumbrero.jpg",
     "note": "Par de bisagras · 3 pulgadas"
   },
   {
@@ -134,7 +127,7 @@
     "name": "Condimentero PortaPlatos",
     "category": "Accesorios de Cocina",
     "price": 12.4,
-    "img": "imgcat/cpp.png",
+    "img": "imgcat/cpp.jpg",
     "note": "Estilo rústico envejecido"
   },
   {
@@ -142,7 +135,7 @@
     "name": "Cesta de cierre lento",
     "category": "Accesorios de Cocina",
     "price": 15.9,
-    "img": "imgcat/ca.png",
+    "img": "imgcat/ca.jpg",
     "note": "Acero inoxidable satinado"
   },
   {
@@ -150,7 +143,7 @@
     "name": "Cesta de cierre lento en U",
     "category": "Accesorios de Cocina",
     "price": 19.9,
-    "img": "imgcat/clu.png",
+    "img": "imgcat/clu.jpg",
     "note": "Acero inoxidable satinado"
   },
   {
@@ -158,7 +151,7 @@
     "name": "Basuero Simple",
     "category": "Basureros de Cocina",
     "price": 12.5,
-    "img": "imgcat/basurero.png",
+    "img": "imgcat/basurero.jpg",
     "note": "Material resistente y fácil de limpiar"
   },
   {
@@ -166,7 +159,7 @@
     "name": "Basuero Doble",
     "category": "Basureros de Cocina",
     "price": 18.75,
-    "img": "imgcat/bd.png",
+    "img": "imgcat/bd.jpg",
     "note": "Diseño moderno y funcional"
   },
   {
@@ -174,7 +167,7 @@
     "name": "Basuero Doble Premium",
     "category": "Basureros de Cocina",
     "price": 24.99,
-    "img": "imgcat/basdp.png",
+    "img": "imgcat/basdp.jpg",
     "note": "Material de alta calidad y acabado premium"
   },
   {
@@ -182,7 +175,7 @@
     "name": "Basuero Doble con Tapa",
     "category": "Basureros de Cocina",
     "price": 22.5,
-    "img": "imgcat/bdt.png",
+    "img": "imgcat/bdt.jpg",
     "note": "Diseño moderno y funcional"
   },
   {
@@ -190,7 +183,7 @@
     "name": "Cesta Abatible Ajustable",
     "category": "Accesorios de Mueble Alto",
     "price": 29.99,
-    "img": "imgcat/caa.png",
+    "img": "imgcat/caa.jpg",
     "note": "Ajustable a diferentes tamaños de gabinetes"
   },
   {
@@ -198,7 +191,7 @@
     "name": "Bandeja de Platos",
     "category": "Accesorios de Mueble Alto",
     "price": 14.5,
-    "img": "imgcat/bdplatos.png",
+    "img": "imgcat/bdplatos.jpg",
     "note": "Diseño elegante y funcional"
   },
   {
@@ -206,7 +199,7 @@
     "name": "Accesorio Abrir Cierre Lento",
     "category": "Accesorios",
     "price": 19.9,
-    "img": "imgcat/aacl.png",
+    "img": "imgcat/aacl.jpg",
     "note": "Acabado: Cromado"
   },
   {
@@ -214,7 +207,7 @@
     "name": "Avento Cierre Lento",
     "category": "Accesorios",
     "price": 27.9,
-    "img": "imgcat/avcl.png",
+    "img": "imgcat/avcl.jpg",
     "note": "Acabado: plastico"
   },
   {
@@ -222,7 +215,7 @@
     "name": "Avento Puerta Doble",
     "category": "Accesorios",
     "price": 49.9,
-    "img": "imgcat/avpd.png",
+    "img": "imgcat/avpd.jpg",
     "note": "Acabado: Plastico"
   },
   {
@@ -230,7 +223,7 @@
     "name": "Avento Puerta Simple",
     "category": "Accesorios",
     "price": 39.9,
-    "img": "imgcat/avps.png",
+    "img": "imgcat/avps.jpg",
     "note": "Acabado: Plastico"
   },
   {
@@ -238,7 +231,7 @@
     "name": "Avento Emportable",
     "category": "Accesorios",
     "price": 59.9,
-    "img": "imgcat/ave.png",
+    "img": "imgcat/ave.jpg",
     "note": "Acabado: Negro Mate"
   },
   {
@@ -246,7 +239,7 @@
     "name": "Escurridor Exterior",
     "category": "Accesorios",
     "price": 24.9,
-    "img": "imgcat/ese.png",
+    "img": "imgcat/ese.jpg",
     "note": "Acabado: Cromado"
   },
   {
@@ -254,7 +247,7 @@
     "name": "Accesorio SS-304",
     "category": "Accesorios",
     "price": 19.9,
-    "img": "imgcat/ass304.png",
+    "img": "imgcat/ass304.jpg",
     "note": "Acero inoxidable"
   },
   {
@@ -262,7 +255,7 @@
     "name": "Tuvo de Acero Inoxidable",
     "category": "Accesorios",
     "price": 29.9,
-    "img": "imgcat/tai.png",
+    "img": "imgcat/tai.jpg",
     "note": "Acero inoxidable"
   },
   {
@@ -270,7 +263,7 @@
     "name": "Porta Cubiertos",
     "category": "Accesorios",
     "price": 14.9,
-    "img": "imgcat/pc.png",
+    "img": "imgcat/pc.jpg",
     "note": "Material resistente y fácil de limpiar"
   },
   {
@@ -278,7 +271,7 @@
     "name": "Torre Space Extraible",
     "category": "Línea Premium",
     "price": 39.9,
-    "img": "imgcat/tosex.png",
+    "img": "imgcat/tosex.jpg",
     "note": "Diseño moderno y funcional"
   },
   {
@@ -286,7 +279,7 @@
     "name": "Torre Extraible",
     "category": "Línea Premium",
     "price": 49.9,
-    "img": "imgcat/tex.png",
+    "img": "imgcat/tex.jpg",
     "note": "Aluminio Antideslizante"
   },
   {
@@ -294,7 +287,7 @@
     "name": "Platero",
     "category": "Línea Premium",
     "price": 59.9,
-    "img": "imgcat/platero.png",
+    "img": "imgcat/platero.jpg",
     "note": "Aluminio y Vidriox"
   },
   {
@@ -302,7 +295,7 @@
     "name": "Ollero",
     "category": "Línea Premium",
     "price": 69.9,
-    "img": "imgcat/ollero.png",
+    "img": "imgcat/ollero.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -310,7 +303,7 @@
     "name": "Condimentero Lateral",
     "category": "Línea Premium",
     "price": 79.9,
-    "img": "imgcat/condl.png",
+    "img": "imgcat/condl.jpg",
     "note": "Acero Inoxidable y Vidrio"
   },
   {
@@ -318,7 +311,7 @@
     "name": "Condimentero Central",
     "category": "Línea Premium",
     "price": 89.9,
-    "img": "imgcat/condc.png",
+    "img": "imgcat/condc.jpg",
     "note": "Acero Inoxidable y Vidrio"
   },
   {
@@ -326,7 +319,7 @@
     "name": "Despensa Abatible",
     "category": "Línea Premium",
     "price": 99.9,
-    "img": "imgcat/desabat.png",
+    "img": "imgcat/desabat.jpg",
     "note": "Aluminio Antideslizante"
   },
   {
@@ -334,7 +327,7 @@
     "name": "Magic Corner (derecho)",
     "category": "Línea Premium",
     "price": 109.9,
-    "img": "imgcat/mcd.png",
+    "img": "imgcat/mcd.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -342,7 +335,7 @@
     "name": "Magic Corner (izquierdo)",
     "category": "Línea Premium",
     "price": 109.9,
-    "img": "imgcat/mci.png",
+    "img": "imgcat/mci.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -350,7 +343,7 @@
     "name": "Super Magic Corner (De Vidrio)",
     "category": "Línea Premium",
     "price": 119.9,
-    "img": "imgcat/supmc.png",
+    "img": "imgcat/supmc.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -358,7 +351,7 @@
     "name": "Cesta Abtible (aluminio)",
     "category": "Línea Premium",
     "price": 129.9,
-    "img": "imgcat/cestaabt.png",
+    "img": "imgcat/cestaabt.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -366,7 +359,7 @@
     "name": "Porta Copas",
     "category": "Línea Premium",
     "price": 139.9,
-    "img": "imgcat/portacopas.png",
+    "img": "imgcat/portacopas.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -374,7 +367,7 @@
     "name": "Columna Extraible (de Vidrio)",
     "category": "Línea Premium",
     "price": 149.9,
-    "img": "imgcat/colexvr.png",
+    "img": "imgcat/colexvr.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -382,7 +375,7 @@
     "name": "Despensa Abatible (de Vidrio)",
     "category": "Línea Premium",
     "price": 159.9,
-    "img": "imgcat/desabatv.png",
+    "img": "imgcat/desabatv.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -390,7 +383,7 @@
     "name": "Cesta Abatible (de Vidrio)",
     "category": "Línea Premium",
     "price": 169.9,
-    "img": "imgcat/cestaabtv.png",
+    "img": "imgcat/cestaabtv.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -398,7 +391,7 @@
     "name": "Riel Cajon S",
     "category": "Línea Premium",
     "price": 179.9,
-    "img": "imgcat/rielcajon.png",
+    "img": "imgcat/rielcajon.jpg",
     "note": "Metal y Vidrio"
   },
   {
@@ -406,7 +399,7 @@
     "name": "Riel Cajon L",
     "category": "Línea Premium",
     "price": 189.9,
-    "img": "imgcat/rielcajonl.png",
+    "img": "imgcat/rielcajonl.jpg",
     "note": "Metal y Vidrio"
   },
   {
@@ -414,7 +407,7 @@
     "name": "Dream Box S Front",
     "category": "Línea Premium",
     "price": 199.9,
-    "img": "imgcat/dreamboxs.png",
+    "img": "imgcat/dreamboxs.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -422,7 +415,7 @@
     "name": "Dream Box L Front",
     "category": "Línea Premium",
     "price": 209.9,
-    "img": "imgcat/dreamboxl.png",
+    "img": "imgcat/dreamboxl.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -430,7 +423,7 @@
     "name": "Riel Sincronizada",
     "category": "Línea Premium",
     "price": 219.9,
-    "img": "imgcat/rielsincronizada.png",
+    "img": "imgcat/rielsincronizada.jpg",
     "note": "Push Open y Soft Close"
   },
   {
@@ -438,7 +431,7 @@
     "name": "Soporte Abatible",
     "category": "Accesorios de Dormitorio",
     "price": 229.9,
-    "img": "imgcat/soporteabatible.png",
+    "img": "imgcat/soporteabatible.jpg",
     "note": "Aluminio y Vidrio"
   },
   {
@@ -446,7 +439,7 @@
     "name": "Esquinero Alfa Giratorio",
     "category": "Accesorios de Dormitorio",
     "price": 239.9,
-    "img": "imgcat/esquinerogiratorio.png",
+    "img": "imgcat/esquinerogiratorio.jpg",
     "note": "Aluminio"
   },
   {
@@ -454,7 +447,7 @@
     "name": "Soporte Extraible de Armadores",
     "category": "Accesorios de Dormitorio",
     "price": 249.9,
-    "img": "imgcat/soporteextraible.png",
+    "img": "imgcat/soporteextraible.jpg",
     "note": "Aluminio"
   },
   {
@@ -462,7 +455,7 @@
     "name": "Colgador Doble para Pantalones",
     "category": "Accesorios de Dormitorio",
     "price": 259.9,
-    "img": "imgcat/colgadordoble.png",
+    "img": "imgcat/colgadordoble.jpg",
     "note": "Aluminio"
   },
   {
@@ -470,7 +463,7 @@
     "name": "Colgador Simple para Pantalones",
     "category": "Accesorios de Dormitorio",
     "price": 269.9,
-    "img": "imgcat/colgadorsimple.png",
+    "img": "imgcat/colgadorsimple.jpg",
     "note": "Aluminio"
   },
   {
@@ -478,7 +471,7 @@
     "name": "Cesta Extraible Para Closet (Alambre)",
     "category": "Accesorios de Dormitorio",
     "price": 279.9,
-    "img": "imgcat/cestaextraible.png",
+    "img": "imgcat/cestaextraible.jpg",
     "note": "Aluminio"
   },
   {
@@ -486,7 +479,7 @@
     "name": "Porta Pantalones Extraible",
     "category": "Accesorios de Dormitorio",
     "price": 289.9,
-    "img": "imgcat/portapantalones.png",
+    "img": "imgcat/portapantalones.jpg",
     "note": "Aluminio"
   },
   {
@@ -494,280 +487,168 @@
     "name": "Joyero Perla",
     "category": "Accesorios de Dormitorio",
     "price": 299.9,
-    "img": "imgcat/joyeroperla.png",
+    "img": "imgcat/joyeroperla.jpg",
     "note": "Aluminio y Gamusa"
   },
   {
     "id": 62,
     "name": "Tiradera AB",
     "category": "Tiraderas y Manijas",
-    "note": "Cód. 11540-AB (96mm), 11540-128-AB (128mm) · Forma: Rectangular / Material: Zamac / Espesor: 20mm",
-    "img": "imgcat/cat_04_1.jpg"
+    "note": "Forma: Rectangular / Material: Zamac / Espesor: 20mm",
+    "img": "imgcat/cat62.jpg"
   },
   {
     "id": 63,
     "name": "Tiradera Recta SN",
     "category": "Tiraderas y Manijas",
-    "note": "Cód. 11540-SN (96mm), 11540-128-SN (128mm) · Forma: Rectangular / Material: Zamac / Espesor: 20mm",
-    "img": "imgcat/cat_04_2.jpg"
+    "note": "Forma: Rectangular / Material: Zamac / Espesor: 20mm",
+    "img": "imgcat/cat63.jpg"
   },
   {
     "id": 64,
     "name": "Tiradera Curva SN",
     "category": "Tiraderas y Manijas",
-    "note": "Cód. 11600-96 (96mm), 11600-128 (128mm) · Forma: Ovalada / Material: Zamac / Espesor: 11mm",
-    "img": "imgcat/cat_04_3.jpg"
+    "note": "Forma: Ovalada / Material: Zamac / Espesor: 11mm",
+    "img": "imgcat/cat64.jpg"
   },
   {
     "id": 65,
     "name": "Tiradera Aluminio",
     "category": "Tiraderas y Manijas",
-    "note": "Cód. 12591-SN (96mm) · Forma: Rectangular / Material: Aluminio / Espesor: 38mm",
-    "img": "imgcat/cat_04_4.jpg"
+    "note": "Forma: Rectangular / Material: Aluminio / Espesor: 38mm",
+    "img": "imgcat/cat65.jpg"
   },
   {
     "id": 66,
     "name": "Tiradera con Diseño AB",
     "category": "Tiraderas y Manijas",
-    "note": "Cód. 11642 (105mm) · Forma: Ovalada / Material: Zamac / Espesor: 10mm",
-    "img": "imgcat/cat_04_5.jpg"
+    "note": "Forma: Ovalada / Material: Zamac / Espesor: 10mm",
+    "img": "imgcat/cat66.jpg"
   },
   {
     "id": 67,
     "name": "Tiradera Concha",
     "category": "Tiraderas y Manijas",
-    "note": "Cód. 11871-SN (64mm), 11871-SN-96 (96mm) · Forma: Concha / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_04_6.jpg"
+    "note": "Forma: Concha / Material: Zamac / Espesor: 35mm",
+    "img": "imgcat/cat67.jpg"
   },
   {
     "id": 68,
     "name": "Tiradera Concha BK",
     "category": "Tiraderas y Manijas",
-    "note": "Cód. 11871-BK (64mm), 11871-BK-96 (96mm) · Forma: Concha / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_04_7.jpg"
+    "note": "Forma: Concha / Material: Zamac / Espesor: 35mm",
+    "img": "imgcat/cat68.jpg"
   },
   {
     "id": 69,
     "name": "Tiradera Embutido 12595-AB",
     "category": "Tiraderas y Manijas",
-    "note": "Cód. 12595-AB (76mm) · Forma: Elipse / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_05_1.jpg"
-  },
-  {
-    "id": 70,
-    "name": "Tiradera Embutido 12594-AB",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 12594-AB (76mm) · Forma: Elipse / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_05_2.jpg"
-  },
-  {
-    "id": 71,
-    "name": "Tiradera Embutido 12594-SN",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 12594-SN (76mm) · Forma: Elipse / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_05_3.jpg"
-  },
-  {
-    "id": 72,
-    "name": "Tiradera Embutido 12595-SN",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. 12595-SN (76mm) · Forma: Elipse / Material: Zamac / Espesor: 35mm",
-    "img": "imgcat/cat_05_4.jpg"
+    "note": "Forma: Elipse / Material: Zamac / Espesor: 35mm",
+    "img": "imgcat/cat69.jpg"
   },
   {
     "id": 73,
     "name": "Tiradera Media Luna 1915-96",
     "category": "Tiraderas y Manijas",
-    "note": "Cód. 1915-96 (96mm), 1915-128 (128mm) · Forma: Media Luna / Material: Zamac / Espesor: 6mm",
-    "img": "imgcat/cat_05_5.jpg"
-  },
-  {
-    "id": 74,
-    "name": "Tiradera Media Luna T832-96",
-    "category": "Tiraderas y Manijas",
-    "note": "Cód. T832-96 (96mm), T832-128 (128mm), T832-160 (160mm)",
-    "img": "imgcat/cat_05_6.jpg"
+    "note": "Forma: Media Luna / Material: Zamac / Espesor: 6mm",
+    "img": "imgcat/cat73.jpg"
   },
   {
     "id": 75,
     "name": "Tiradera Recta",
     "category": "Tiraderas y Manijas",
     "note": "Cód. 2813-32 (32mm), 2813-64 (64mm), 2813-96 (96mm)",
-    "img": "imgcat/cat_05_7.jpg"
+    "img": "imgcat/cat75.jpg"
   },
   {
     "id": 76,
     "name": "Tiradera en Forma de T",
     "category": "Tiraderas y Manijas",
     "note": "Cód. 13050-T-10 (40mm), 13050-T-12 (50mm)",
-    "img": "imgcat/cat_05_8.jpg"
+    "img": "imgcat/cat76.jpg"
   },
   {
     "id": 77,
     "name": "Tiradera en L",
     "category": "Tiraderas y Manijas",
     "note": "4 referencias · Cód. T333-96 a T333-192",
-    "img": "imgcat/cat_06_1.jpg"
+    "img": "imgcat/cat77.jpg"
   },
   {
     "id": 78,
     "name": "Tiradera SN",
     "category": "Tiraderas y Manijas",
     "note": "7 referencias · Cód. 11055-96 a 11055-320 · Espesor: 12mm",
-    "img": "imgcat/cat_06_2.jpg"
+    "img": "imgcat/cat78.jpg"
   },
   {
     "id": 79,
     "name": "Tiradera con Diseño",
     "category": "Tiraderas y Manijas",
     "note": "Cód. T611-96 (96mm)",
-    "img": "imgcat/cat_06_3.jpg"
-  },
-  {
-    "id": 80,
-    "name": "Tiradera Delgada Pesada",
-    "category": "Tiraderas y Manijas",
-    "note": "12 referencias · Cód. 13050-10-64 a 13050-10-500 · Forma: Tubular / Material: Hierro / Espesor: 10mm",
-    "img": "imgcat/cat_06_4.jpg"
+    "img": "imgcat/cat79.jpg"
   },
   {
     "id": 81,
     "name": "Liviana Delgada 10MM",
     "category": "Tiraderas y Manijas",
     "note": "9 referencias · Cód. 13050-10-SS-64 a 13050-10-SS-320",
-    "img": "imgcat/cat_07_1.jpg"
+    "img": "imgcat/cat81.jpg"
   },
   {
     "id": 82,
     "name": "Tubular Liviana 12MM",
     "category": "Tiraderas y Manijas",
     "note": "9 referencias · Cód. 13050-SS-64 a 13050-SS-320",
-    "img": "imgcat/cat_07_2.jpg"
+    "img": "imgcat/cat82.jpg"
   },
   {
     "id": 83,
     "name": "Tubular Sólida 12MM",
     "category": "Tiraderas y Manijas",
     "note": "14 referencias · Cód. 13050-64 a 13050-750",
-    "img": "imgcat/cat_07_3.jpg"
+    "img": "imgcat/cat83.jpg"
   },
   {
     "id": 84,
     "name": "Tubular Negra 13050-10-64-BK",
     "category": "Tiraderas y Manijas",
     "note": "10 referencias · Cód. 13050-10-64-BK a 13050-10-320-BK",
-    "img": "imgcat/cat_08_1.jpg"
+    "img": "imgcat/cat84.jpg"
   },
   {
     "id": 85,
     "name": "Tiradera BK",
     "category": "Tiraderas y Manijas",
     "note": "5 referencias · Cód. 11055-BK-96 a 11055-BK-224",
-    "img": "imgcat/cat_08_2.jpg"
+    "img": "imgcat/cat85.jpg"
   },
   {
     "id": 86,
     "name": "Tubular Negra 13050-64-BK",
     "category": "Tiraderas y Manijas",
     "note": "12 referencias · Cód. 13050-64-BK a 13050-400-BK",
-    "img": "imgcat/cat_08_3.jpg"
+    "img": "imgcat/cat86.jpg"
   },
   {
     "id": 87,
     "name": "Tiradera T555",
     "category": "Tiraderas y Manijas",
     "note": "4 referencias · Cód. T555-96 a T555-192",
-    "img": "imgcat/cat_08_4.jpg"
+    "img": "imgcat/cat87.jpg"
   },
   {
     "id": 88,
     "name": "Tiradera 13050",
     "category": "Tiraderas y Manijas",
-    "note": "9 referencias · Cód. 13050-SS-64-BK a 13050-SS-320-BK · Forma: Tubular / Color: Negro",
-    "img": "imgcat/cat_09_1.jpg"
+    "note": "Forma: Tubular / Color: Negro",
+    "img": "imgcat/cat88.jpg"
   },
   {
     "id": 89,
     "name": "Tiradera 1801",
     "category": "Tiraderas y Manijas",
-    "note": "7 referencias · Cód. 1801-96 a 1801-320 · Forma: Recta / Color: Satinado",
-    "img": "imgcat/cat_09_2.jpg"
-  },
-  {
-    "id": 90,
-    "name": "Tiradera 1802 1802-SS-96-BK",
-    "category": "Tiraderas y Manijas",
-    "note": "5 referencias · Cód. 1802-SS-96-BK a 1802-SS-224-BK · Forma: Recta / Material: Inox / Espesor: 14mm",
-    "img": "imgcat/cat_09_3.jpg"
-  },
-  {
-    "id": 91,
-    "name": "Tiradera 1802 1802-96",
-    "category": "Tiraderas y Manijas",
-    "note": "7 referencias · Cód. 1802-96 a 1802-320 · Forma: Recta / Material: Hierro / Color: Satinado",
-    "img": "imgcat/cat_10_1.jpg"
-  },
-  {
-    "id": 92,
-    "name": "Tiradera 13059",
-    "category": "Tiraderas y Manijas",
-    "note": "7 referencias · Cód. 13569-96 a 13569-320 · Forma: Recta / Color: Satinado",
-    "img": "imgcat/cat_10_2.jpg"
-  },
-  {
-    "id": 93,
-    "name": "Tiradera 13051",
-    "category": "Tiraderas y Manijas",
-    "note": "7 referencias · Cód. 13051-64 a 13051-256 · Forma: Recta / Color: Satinado",
-    "img": "imgcat/cat_10_3.jpg"
-  },
-  {
-    "id": 94,
-    "name": "Tiradera 13051 BK",
-    "category": "Tiraderas y Manijas",
-    "note": "5 referencias · Cód. 13051-SS-96-BK a 13051-SS-224-BK · Forma: Recta / Material: Inox / Espesor: 12mm",
-    "img": "imgcat/cat_10_4.jpg"
-  },
-  {
-    "id": 95,
-    "name": "Botón B2016",
-    "category": "Botones",
-    "note": "Cód. B2016 (HAH: 20x16mm) · Forma: Rectangular / Color: Satinado",
-    "img": "imgcat/cat_12_1.jpg"
-  },
-  {
-    "id": 96,
-    "name": "Botón B3838-SN",
-    "category": "Botones",
-    "note": "Cód. B3838-SN (HAH: 38x38mm) · Forma: Cuadrada / Color: Satinado",
-    "img": "imgcat/cat_12_2.jpg"
-  },
-  {
-    "id": 97,
-    "name": "Botón 21540 21540-SN",
-    "category": "Botones",
-    "note": "Cód. 21540-SN (Medidas: 2cm x 2cm) · Forma: Cuadrada / Color: Satinado / Material: Zinc.",
-    "img": "imgcat/cat_12_3.jpg"
-  },
-  {
-    "id": 98,
-    "name": "Botón 21540 21540",
-    "category": "Botones",
-    "note": "Cód. 21540 (Medidas: 2cm x 2cm), 21870-SN (26x19mm) · Forma: Cuadrada / Color: Satinado / Material: Zinc Alloy",
-    "img": "imgcat/cat_12_4.jpg"
-  },
-  {
-    "id": 99,
-    "name": "Botón 21870",
-    "category": "Botones",
-    "note": "Cód. 21870-SN (26x19mm) · Forma: Cuadrada / Color: Satinado / Material: Zinc Alloy",
-    "img": "imgcat/cat_12_5.jpg"
-  },
-  {
-    "id": 100,
-    "name": "Botón 2504",
-    "category": "Botones",
-    "note": "Cód. 2504-SN (28mm)",
-    "img": "imgcat/cat_13_1.jpg"
+    "note": "Forma: Recta / Color: Satinado",
+    "img": "imgcat/cat89.jpg"
   }
 ]
