@@ -5,8 +5,7 @@
     "category": "Accesorios de Cocina",
     "price": 8.5,
     "note": "Acabado en acero inoxidable 304",
-    "img": "imgcat/lavabo.jpg",
-    "icon": "lavabo"
+    "img": "imgcat/lavabo.jpg"
   },
   {
     "id": 2,
@@ -18,7 +17,7 @@
   },
   {
     "id": 3,
-    "name": "Columna Extraible",
+    "name": "Columna Extraíble",
     "category": "Accesorios de Cocina",
     "img": "imgcat/ce.jpg",
     "price": 49.9,
@@ -38,14 +37,14 @@
     "category": "Accesorios de Cocina",
     "price": 6.9,
     "img": "imgcat/esquineros.jpg",
-    "note": "50 unidades · acero zincado"
+    "note": "Esquinero giratorio con cierre lento"
   },
   {
     "id": 6,
     "name": "Bandeja Oscilante de Cierre Lento",
     "category": "Accesorios de Cocina",
     "price": 89.99,
-    "note": "Clave numérica y tarjeta",
+    "note": "Bandeja oscilante con cierre lento",
     "img": "imgcat/bandeja.jpg",
     "isNew": true
   },
@@ -72,12 +71,12 @@
     "category": "Accesorios de Cocina",
     "price": 72,
     "img": "imgcat/dab.jpg",
-    "note": "Modulo Bajo",
+    "note": "Módulo Bajo",
     "isNew": true
   },
   {
     "id": 10,
-    "name": "Cesta Extraible Lateral",
+    "name": "Cesta Extraíble Lateral",
     "category": "Accesorios de Cocina",
     "img": "imgcat/cel.jpg",
     "price": 11.2,
@@ -89,7 +88,7 @@
     "category": "Accesorios de Cocina",
     "img": "imgcat/cpb.jpg",
     "price": 5.4,
-    "note": "Protege paredes y puertas"
+    "note": "Organizador para botellas y frascos"
   },
   {
     "id": 12,
@@ -97,14 +96,14 @@
     "category": "Accesorios de Cocina",
     "price": 22.3,
     "img": "imgcat/cmu.jpg",
-    "note": "Arco templado · 50 mm"
+    "note": "Organizador multiusos para cocina"
   },
   {
     "id": 13,
     "name": "Cesto de Cierre Lento",
     "category": "Accesorios de Cocina",
     "img": "imgcat/cc.jpg",
-    "note": "Hierro forjado · 3 ganchos"
+    "note": "Cesto con cierre lento"
   },
   {
     "id": 14,
@@ -112,7 +111,7 @@
     "category": "Accesorios de Cocina",
     "price": 13.6,
     "img": "imgcat/cdn.jpg",
-    "note": "Latón pulido · roseta 50 mm"
+    "note": "Cesto de dos niveles"
   },
   {
     "id": 15,
@@ -120,15 +119,15 @@
     "category": "Accesorios de Cocina",
     "price": 7.8,
     "img": "imgcat/lumbrero.jpg",
-    "note": "Par de bisagras · 3 pulgadas"
+    "note": "Organizador para cocina"
   },
   {
     "id": 16,
-    "name": "Condimentero PortaPlatos",
+    "name": "Condimentero Portaplatos",
     "category": "Accesorios de Cocina",
     "price": 12.4,
     "img": "imgcat/cpp.jpg",
-    "note": "Estilo rústico envejecido"
+    "note": "Portaplatos con compartimento para condimentos"
   },
   {
     "id": 17,
@@ -148,7 +147,7 @@
   },
   {
     "id": 19,
-    "name": "Basuero Simple",
+    "name": "Basurero Simple",
     "category": "Basureros de Cocina",
     "price": 12.5,
     "img": "imgcat/basurero.jpg",
@@ -156,7 +155,7 @@
   },
   {
     "id": 20,
-    "name": "Basuero Doble",
+    "name": "Basurero Doble",
     "category": "Basureros de Cocina",
     "price": 18.75,
     "img": "imgcat/bd.jpg",
@@ -164,7 +163,7 @@
   },
   {
     "id": 21,
-    "name": "Basuero Doble Premium",
+    "name": "Basurero Doble Premium",
     "category": "Basureros de Cocina",
     "price": 24.99,
     "img": "imgcat/basdp.jpg",
@@ -172,7 +171,7 @@
   },
   {
     "id": 22,
-    "name": "Basuero Doble con Tapa",
+    "name": "Basurero Doble con Tapa",
     "category": "Basureros de Cocina",
     "price": 22.5,
     "img": "imgcat/bdt.jpg",
@@ -228,7 +227,7 @@
   },
   {
     "id": 29,
-    "name": "Avento Emportable",
+    "name": "Avento Empotrable",
     "category": "Accesorios",
     "price": 59.9,
     "img": "imgcat/ave.jpg",
@@ -252,7 +251,7 @@
   },
   {
     "id": 32,
-    "name": "Tuvo de Acero Inoxidable",
+    "name": "Tubo de Acero Inoxidable",
     "category": "Accesorios",
     "price": 29.9,
     "img": "imgcat/tai.jpg",
@@ -268,7 +267,7 @@
   },
   {
     "id": 34,
-    "name": "Torre Space Extraible",
+    "name": "Torre Space Extraíble",
     "category": "Línea Premium",
     "price": 39.9,
     "img": "imgcat/tosex.jpg",
@@ -276,7 +275,7 @@
   },
   {
     "id": 35,
-    "name": "Torre Extraible",
+    "name": "Torre Extraíble",
     "category": "Línea Premium",
     "price": 49.9,
     "img": "imgcat/tex.jpg",
@@ -288,7 +287,7 @@
     "category": "Línea Premium",
     "price": 59.9,
     "img": "imgcat/platero.jpg",
-    "note": "Aluminio y Vidriox"
+    "note": "Aluminio y Vidrio"
   },
   {
     "id": 37,
@@ -316,7 +315,7 @@
   },
   {
     "id": 40,
-    "name": "Despensa Abatible",
+    "name": "Despensa Abatible Premium",
     "category": "Línea Premium",
     "price": 99.9,
     "img": "imgcat/desabat.jpg",
@@ -348,7 +347,7 @@
   },
   {
     "id": 44,
-    "name": "Cesta Abtible (aluminio)",
+    "name": "Cesta Abatible (Aluminio)",
     "category": "Línea Premium",
     "price": 129.9,
     "img": "imgcat/cestaabt.jpg",
@@ -364,7 +363,7 @@
   },
   {
     "id": 46,
-    "name": "Columna Extraible (de Vidrio)",
+    "name": "Columna Extraíble (de Vidrio)",
     "category": "Línea Premium",
     "price": 149.9,
     "img": "imgcat/colexvr.jpg",
@@ -444,7 +443,7 @@
   },
   {
     "id": 56,
-    "name": "Soporte Extraible de Armadores",
+    "name": "Soporte Extraíble de Armadores",
     "category": "Accesorios de Dormitorio",
     "price": 249.9,
     "img": "imgcat/soporteextraible.jpg",
@@ -468,7 +467,7 @@
   },
   {
     "id": 59,
-    "name": "Cesta Extraible Para Closet (Alambre)",
+    "name": "Cesta Extraíble Para Closet (Alambre)",
     "category": "Accesorios de Dormitorio",
     "price": 279.9,
     "img": "imgcat/cestaextraible.jpg",
@@ -476,7 +475,7 @@
   },
   {
     "id": 60,
-    "name": "Porta Pantalones Extraible",
+    "name": "Porta Pantalones Extraíble",
     "category": "Accesorios de Dormitorio",
     "price": 289.9,
     "img": "imgcat/portapantalones.jpg",
@@ -488,7 +487,7 @@
     "category": "Accesorios de Dormitorio",
     "price": 299.9,
     "img": "imgcat/joyeroperla.jpg",
-    "note": "Aluminio y Gamusa"
+    "note": "Aluminio y Gamuza"
   },
   {
     "id": 62,
@@ -541,7 +540,7 @@
   },
   {
     "id": 69,
-    "name": "Tiradera Embutido 12595-AB",
+    "name": "Tiradera Embutida 12595-AB",
     "category": "Tiraderas y Manijas",
     "note": "Forma: Elipse / Material: Zamac / Espesor: 35mm",
     "img": "imgcat/cat69.jpg"

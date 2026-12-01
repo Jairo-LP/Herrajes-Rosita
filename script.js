@@ -1,14 +1,5 @@
 // CATALOGO DE PRODUCTOS (se carga desde data/products.json)
 let products = [];
-const priceFormatter = new Intl.NumberFormat('es-EC', {
-  style: 'currency',
-  currency: 'USD',
-  minimumFractionDigits: 2,
-});
-
-function formatPrice(value) {
-  return priceFormatter.format(value);
-}
 
 function normalize(text) {
   return text
@@ -18,24 +9,34 @@ function normalize(text) {
     .trim();
 }
 
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (char) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;',
+  }[char]));
+}
+
 function cardTemplate(product) {
   let badge = '';
   if (product.isNew) {
     badge = '<span class="badge badge-new">Nuevo</span>';
   }
 
+  const image = product.img || 'imgcat/placeholder.jpg';
+
   return `
     <article class="product-card">
       <div class="product-media">
         ${badge}
-        <img class="product-img" src="${product.img || 'imgcat/placeholder.jpg'}" alt="${product.name}" loading="lazy">
+        <img class="product-img" src="${escapeHtml(image)}" alt="${escapeHtml(product.name)}" loading="lazy">
       </div>
       <div class="product-body">
-        <span class="product-category">${product.category}</span>
-        <h3 class="product-name">${product.name}</h3>
-        <p class="product-note">${product.note || ''}</p>
-        <div class="product-foot">
-        </div>
+        <span class="product-category">${escapeHtml(product.category)}</span>
+        <h3 class="product-name">${escapeHtml(product.name)}</h3>
+        <p class="product-note">${escapeHtml(product.note)}</p>
       </div>
     </article>
   `;
@@ -100,7 +101,7 @@ function renderCatalog() {
 
   let visible = products.filter((product) => {
     const matchesCategory = category === 'all' || product.category === category;
-    const haystack = normalize(`${product.name} ${product.category} ${product.note}`);
+    const haystack = normalize(`${product.name} ${product.category} ${product.note ?? ''}`);
     return matchesCategory && (!term || haystack.includes(term));
   });
 
@@ -135,8 +136,19 @@ function createCarousel({ root, track, dots, prev, next, items, label, slide, in
   let timer = null;
   let touchStartX = null;
 
+  if (items.length === 0) {
+    dots.innerHTML = '';
+    track.innerHTML = '';
+    return {
+      items,
+      get index() {
+        return 0;
+      },
+    };
+  }
+
   dots.innerHTML = items
-    .map((item, position) => `<button class="carousel-dot" type="button" data-index="${position}" aria-label="Mostrar ${label(item)}"></button>`)
+    .map((item, position) => `<button class="carousel-dot" type="button" data-index="${position}" aria-label="Mostrar ${escapeHtml(label(item))}"></button>`)
     .join('');
 
   function render() {
@@ -162,13 +174,13 @@ function createCarousel({ root, track, dots, prev, next, items, label, slide, in
   }
 
   function start() {
-    if (timer !== null || reduceMotion.matches) return;
+    if (timer !== null || reduceMotion.matches || document.hidden) return;
     timer = setInterval(() => show(index + 1), interval);
   }
 
   function restart() {
     stop();
-    start();
+    resume();
   }
 
   function resume() {
@@ -238,7 +250,7 @@ function createCarousel({ root, track, dots, prev, next, items, label, slide, in
 }
 
 function setupProductCarousel() {
-  const carouselProducts = [...new Map(products.map((product) => [product.category, product])).values()].slice(0, 6);
+  const carouselProducts = [...new Map(products.map((product) => [product.category, product])).values()];
   const productCarousel = createCarousel({
     root: document.getElementById('carousel'),
     track: document.getElementById('carouselTrack'),
@@ -251,13 +263,13 @@ function setupProductCarousel() {
     slide: (product, index, total) => `
       <article class="carousel-slide">
         <div class="carousel-media">
-          <img src="${product.img}" alt="${product.name}">
+          <img src="${escapeHtml(product.img)}" alt="${escapeHtml(product.name)}" loading="lazy" decoding="async">
           <span class="carousel-counter">${index + 1} / ${total}</span>
         </div>
         <div class="carousel-info">
-          <span class="product-category">${product.category}</span>
-          <h3>${product.name}</h3>
-          <p>${product.note || ''}</p>
+          <span class="product-category">${escapeHtml(product.category)}</span>
+          <h3>${escapeHtml(product.name)}</h3>
+          <p>${escapeHtml(product.note)}</p>
           <div class="carousel-foot">
             
             <button class="btn btn-primary" type="button" data-tab-go="catalogo">Ver en el catálogo</button>
@@ -288,22 +300,22 @@ const branches = [
     map: 'https://maps.app.goo.gl/hhgFxztEF9j22GHK7',
   },
   {
-    name: 'Sucursal 1',
-    address: 'La Bretaña, Av. Pedro Vicente y La Cocha',
+    name: 'La Bretaña',
+    address: 'Av. Pedro Vicente y La Cocha',
     address2: '0960758920',
     image: 'ImgSucursales/Bretaña.jpg',
     map: 'https://maps.app.goo.gl/L6wbarswuFd9Bnmw6',
   },
   {
-    name: 'Sucursal 2',
-    address: 'Guamani, Av Pedro Vicente M. y S64 Patricio Romero',
+    name: 'Guamani',
+    address: 'Av. Pedro Vicente M. y S64 Patricio Romero',
     address2: '0960758964',
     image: 'ImgSucursales/Guamani.jpg',
     map: 'https://maps.app.goo.gl/sokw4p3P1anDVnAH8',
   },
   {
-    name: 'Sucursal 3',
-    address: 'La Floresta N24b, Madrid E14-21 y Lugo',
+    name: 'La Floresta',
+    address: 'N24b, Madrid E14-21 y Lugo',
     address2: '0959445170',
     image: 'ImgSucursales/Floresta.jpg',
     map: 'https://maps.app.goo.gl/BuFEehruW4F3MazTA',
@@ -326,17 +338,17 @@ createCarousel({
   slide: (branch, index, total) => `
     <article class="carousel-slide branch-slide">
       <div class="branch-photo">
-        <img src="${branch.image}" alt="Foto del establecimiento: ${branch.name}">
+        <img src="${escapeHtml(branch.image)}" alt="Foto del establecimiento: ${escapeHtml(branch.name)}" loading="lazy" decoding="async">
         <span class="branch-photo-hint">Foto del establecimiento</span>
         <span class="carousel-counter">${index + 1} / ${total}</span>
       </div>
       <div class="carousel-info">
         <span class="product-category">Dirección</span>
-        <h3>${branch.name}</h3>
-        <p>${branch.address}</p>
-        <p class="branch-phone"><a href="${branch.phoneHref}">${branch.address2}</a></p>
+        <h3>${escapeHtml(branch.name)}</h3>
+        <p>${escapeHtml(branch.address)}</p>
+        <p class="branch-phone"><a href="${escapeHtml(branch.phoneHref)}">${escapeHtml(branch.address2)}</a></p>
         <div class="carousel-foot">
-          <a class="btn btn-primary" href="${branch.map}" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+          <a class="btn btn-primary" href="${escapeHtml(branch.map)}" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
         </div>
       </div>
     </article>
@@ -358,82 +370,106 @@ let chatStarted = false;
 
 const chatRules = [
   {
-    keywords: ['bisagra', 'bisagras'],
+    keywords: ['despensa', 'despensas'],
     reply:
-      'Tenemos bisagras de acero inoxidable desde $3,25, bisagras de libro desde $7,80 y bisagras hidráulicas desde $27,90. También vendemos kits de tornillos para instalación.',
-    suggestions: ['Ver catálogo', 'Precios', 'Garantía'],
+      'Tenemos despensas de cierre lento, despensas abatibles y modelos de la Línea Premium en aluminio y vidrio. ¿Te interesa alguna en particular?',
+    suggestions: ['Ver catálogo', 'Garantía', 'Sucursales'],
   },
   {
-    keywords: ['cerradura', 'cerraduras', 'candado', 'candados', 'llave', 'seguridad'],
+    keywords: ['cesta', 'cestas', 'cesto', 'cestos'],
     reply:
-      'En cerraduras tienes opciones desde $22,30 (candado de alta seguridad), la cerradura multipunto a $49,90 y la cerradura electrónica con teclado a $89,99.',
-    suggestions: ['Ver catálogo', 'Garantía', 'Precios'],
+      'Manejamos cestas extraíbles, giratorias, multiusos, portabotellas y cestas para clóset. Puedes verlas todas en la pestaña Catálogo.',
+    suggestions: ['Ver catálogo', 'Garantía', 'Sucursales'],
   },
   {
-    keywords: ['manija', 'manijas', 'picaporte', 'tirador'],
+    keywords: ['basurero', 'basureros', 'basuero', 'basueros'],
     reply:
-       'Nuestras manijas van desde $13,60 (redonda de latón) y $18,75 (palanca negra mate). Todas incluyen tornillos de instalación.',
-    suggestions: ['Ver catálogo', 'Precios', 'Garantía'],
+      'Tenemos basureros simples y dobles, incluyendo modelos premium y con tapa. Todos pensados para cocina.',
+    suggestions: ['Ver catálogo', 'Garantía', 'Sucursales'],
   },
   {
-    keywords: ['herradura', 'herraduras'],
+    keywords: ['esquinero', 'esquineros', 'magic', 'corner'],
     reply:
-       'Las herraduras decorativas están desde $8,50. También tenemos herradura magnética, de pared vintage y pasadores de embutir. Son ideales para puertas y decoración.',
-    suggestions: ['Ver catálogo', 'Precios', 'Horario'],
+      'Contamos con esquineros Magic, Magic Corner y Super Magic Corner para aprovechar mejor el espacio de tu cocina.',
+    suggestions: ['Ver catálogo', 'Garantía', 'Sucursales'],
   },
   {
-    keywords: ['tornillo', 'tornillos', 'tornilleria'],
+    keywords: ['riel', 'rieles', 'cajon', 'cajones', 'dream box', 'dreambox'],
     reply:
-       'El kit de 50 tornillos para bisagras cuesta $6,90. También contamos con tornillería suelta; dime qué medida necesitas y te asesoramos.',
-    suggestions: ['Ver catálogo', 'Precios', 'Asesor'],
+      'Tenemos rieles para cajón, riel sincronizada y el sistema Dream Box en versión S y L. Ideales para closets y muebles.',
+    suggestions: ['Ver catálogo', 'Garantía', 'Sucursales'],
+  },
+  {
+    keywords: ['tiradera', 'tiraderas', 'manija', 'manijas', 'tirador', 'tiradores'],
+    reply:
+      'En tiraderas y manijas tienes modelos rectos, curvos, tipo concha, en aluminio y con diseño. También manijas para clóset.',
+    suggestions: ['Ver catálogo', 'Garantía', 'Sucursales'],
+  },
+  {
+    keywords: ['colgador', 'colgadores', 'pantalon', 'pantalones', 'closet', 'closets', 'dormitorio'],
+    reply:
+      'Para dormitorio y clóset tenemos colgadores de pantalones, porta pantalones extraíble, cestas para clóset y joyero.',
+    suggestions: ['Ver catálogo', 'Garantía', 'Sucursales'],
+  },
+  {
+    keywords: ['cocina', 'cocinas'],
+    reply:
+      'En accesorios de cocina encontrarás cestas, despensas, esquinero Magic, basureros, portaplatos, escurridores y más.',
+    suggestions: ['Ver catálogo', 'Garantía', 'Sucursales'],
+  },
+  {
+    keywords: ['bisagra', 'bisagras', 'cerradura', 'cerraduras', 'candado', 'candados', 'tornillo', 'tornillos', 'tornilleria', 'herradura', 'herraduras'],
+    reply:
+      'Nuestro catálogo está enfocado en accesorios para cocina, clósets, tiraderas y herrajes para muebles. Si buscas bisagras, cerraduras o tornillería, escríbenos y te confirmamos disponibilidad.',
+    suggestions: ['Ver catálogo', 'Contacto', 'Sucursales'],
   },
   {
     keywords: ['precio', 'precios', 'cuanto cuesta', 'cuanto vale', 'costo', 'costos', 'valor'],
     reply:
-      'Nuestros precios van desde $3,25 hasta $89,99 según el producto. Todos incluyen IVA y tienen garantía de 6 meses. Puedes ver cada precio en la pestaña Catálogo.',
-    suggestions: ['Ver catálogo', 'Garantía', 'Métodos de pago'],
+      'Los precios los manejamos directamente en cada sucursal. Escríbenos o visítanos y con gusto te cotizamos el producto que necesites.',
+    suggestions: ['Ver catálogo', 'Sucursales', 'Contacto'],
   },
   {
     keywords: ['horario', 'horarios', 'abierto', 'abren', 'cierran', 'atienden', 'atencion'],
     reply:
-      'Atendemos de lunes a viernes de 8:00 a 18:00 y los sábados de 8:00 a 13:00. Los domingos permanecemos cerrados.',
-    suggestions: ['Ubicación', 'Precios', 'Ver catálogo'],
+      'Atendemos de lunes a viernes de 8:00 a 17:30 y los sábados de 8:00 a 13:00. Los domingos permanecemos cerrados.',
+    suggestions: ['Sucursales', 'Contacto', 'Ver catálogo'],
   },
   {
-    keywords: ['ubicacion', 'direccion', 'donde estan', 'donde queda', 'local', 'sucursal', 'como llego'],
+    keywords: ['ubicacion', 'direccion', 'donde estan', 'donde queda', 'local', 'sucursal', 'sucursales', 'como llego'],
     reply:
-      'Estamos en Calle 10 de Agosto y Bolívar, Local 4, frente al parque central. Puedes llamarnos al +593 99 123 4567 si necesitas indicaciones.',
+      'Tenemos 4 sucursales: Matriz (Av. Mariscal Sucre y Carancqui), La Bretaña, Guamani y La Floresta. En la sección Nosotros puedes ver la dirección y el mapa de cada una.',
     suggestions: ['Horario', 'Contacto', 'Ver catálogo'],
   },
   {
     keywords: ['pago', 'pagos', 'tarjeta', 'tarjetas', 'efectivo', 'transferencia', 'transferencias', 'paypal'],
     reply:
-      'Aceptamos efectivo, tarjetas de débito y crédito, y transferencias bancarias. Para compras por WhatsApp coordinamos el pago de tu compra.',
+      'Aceptamos efectivo, tarjetas de débito y crédito, y transferencias bancarias. Para compras coordinamos el pago en la sucursal.',
     suggestions: ['Horario', 'Contacto', 'Ver catálogo'],
   },
   {
     keywords: ['garantia', 'garantias', 'devolucion', 'devoluciones', 'cambio', 'cambios'],
     reply:
-      'Todos nuestros herrajes tienen 6 meses de garantía por defectos de fabricación. Si algo no funciona, acércate al local con tu comprobante y lo revisamos sin costo.',
+      'Todos nuestros herrajes tienen 3 meses de garantía por defectos de fabricación. Si algo no funciona, acércate a la sucursal con tu comprobante y lo revisamos sin costo.',
     suggestions: ['Contacto', 'Horario', 'Ver catálogo'],
   },
   {
     keywords: ['catalogo', 'productos', 'que venden', 'que tienen', 'inventario', 'modelos'],
     reply:
-      'En el catálogo encontrarás bisagras, cerraduras, manijas, herraduras decorativas, tornillería y accesorios. Puedes filtrar por categoría, buscar por nombre y ordenar por precio.',
+      'En el catálogo encontrarás accesorios de cocina, basureros, accesorios de mueble alto, línea Premium, accesorios de dormitorio y tiraderas y manijas. Puedes filtrar por categoría y buscar por nombre.',
     suggestions: ['Precios', 'Horario', 'Garantía'],
     action: 'catalogo',
   },
   {
     keywords: ['asesor', 'asesora', 'humano', 'persona', 'whatsapp', 'telefono', 'contacto', 'llamar', 'correo'],
     reply:
-      'Puedes hablar con un asesor por WhatsApp al +593 99 752 5832 o escribir a herrajes_rosita@hotmail.com. Respondemos en horario de atención: L-V de 8:00 a 18:00 y sábados hasta las 13:00.',
-    suggestions: ['Horario', 'Ubicación', 'Ver catálogo'],
+      'Puedes llamarnos al +593 98 244 1399 o escribir a herrajes_rosita@hotmail.com. También puedes acercarte a cualquiera de nuestras 4 sucursales en horario de atención.',
+    suggestions: ['Horario', 'Sucursales', 'Ver catálogo'],
   },
   {
     keywords: ['hola', 'buenas', 'buenos dias', 'buenas tardes', 'buenas noches', 'que tal', 'saludos', 'hey'],
     reply:
-       '¡Hola! Soy Herra, tu asistente virtual. Puedo ayudarte con productos, precios, horarios y garantías. ¿Qué deseas saber?',
+      '¡Hola! Soy Herra, tu asistente virtual de Herrajes Rosita. Puedo ayudarte con productos, horarios, sucursales y garantías. ¿Qué deseas saber?',
     suggestions: defaultSuggestions,
   },
   {
@@ -443,7 +479,7 @@ const chatRules = [
   },
   {
     keywords: ['adios', 'chao', 'hasta luego', 'nos vemos', 'bye'],
-    reply: '¡Hasta pronto! Gracias por visitar Herraduras. Que tengas un buen día.',
+    reply: '¡Hasta pronto! Gracias por visitar Herrajes Rosita. Que tengas un buen día.',
     suggestions: ['Ver catálogo', 'Horario'],
   },
 ];
@@ -476,15 +512,14 @@ function addMessage(text, sender) {
 function showTyping() {
   const typing = document.createElement('div');
   typing.className = 'msg msg-bot typing';
-  typing.id = 'typingIndicator';
   typing.innerHTML =
     '<span class="msg-avatar" aria-hidden="true">H</span><div class="msg-bubble" aria-label="Herra está escribiendo"><span class="typing-dot"></span><span class="typing-dot"></span><span class="typing-dot"></span></div>';
   chatMessages.appendChild(typing);
   chatMessages.scrollTop = chatMessages.scrollHeight;
+  return typing;
 }
 
-function hideTyping() {
-  const typing = document.getElementById('typingIndicator');
+function hideTyping(typing) {
   if (typing) typing.remove();
 }
 
@@ -500,7 +535,7 @@ function setQuickReplies(suggestions) {
   });
 }
 
-let replyTimeout;
+let replyQueue = Promise.resolve();
 
 function sendChatMessage(rawText) {
   const text = rawText.trim();
@@ -509,23 +544,28 @@ function sendChatMessage(rawText) {
   addMessage(text, 'user');
   chatInput.value = '';
   setQuickReplies([]);
-  showTyping();
 
+  const typing = showTyping();
   const rule = findReply(text);
-  clearTimeout(replyTimeout);
 
-  replyTimeout = setTimeout(() => {
-    hideTyping();
-    const reply = rule
-      ? rule.reply
-      : 'No estoy seguro de haber entendido. Puedo ayudarte con horarios, precios, productos y garantías. También puedes pedir hablar con un asesor.';
-    addMessage(reply, 'bot');
-    setQuickReplies(rule && rule.suggestions ? rule.suggestions : defaultSuggestions);
+  replyQueue = replyQueue.then(
+    () =>
+      new Promise((resolve) => {
+        setTimeout(() => {
+          hideTyping(typing);
+          const reply = rule
+            ? rule.reply
+            : 'No estoy seguro de haber entendido. Puedo ayudarte con horarios, productos, sucursales y garantías. También puedes pedir hablar con un asesor.';
+          addMessage(reply, 'bot');
+          setQuickReplies(rule && rule.suggestions ? rule.suggestions : defaultSuggestions);
 
-    if (rule && rule.action === 'catalogo') {
-      switchTab('catalogo');
-    }
-  }, 700);
+          if (rule && rule.action === 'catalogo') {
+            switchTab('catalogo');
+          }
+          resolve();
+        }, 700);
+      })
+  );
 }
 
 function openChat() {
@@ -536,7 +576,7 @@ function openChat() {
   if (!chatStarted) {
     chatStarted = true;
     addMessage(
-      '¡Hola! Soy Herra, tu asistente virtual de Herraduras. Puedo ayudarte con productos, precios, horarios y garantías. ¿Qué necesitas?',
+      '¡Hola! Soy Herra, tu asistente virtual de Herrajes Rosita. Puedo ayudarte con productos, horarios, sucursales y garantías. ¿Qué necesitas?',
       'bot'
     );
     setQuickReplies(defaultSuggestions);
@@ -574,6 +614,42 @@ document.addEventListener('keydown', (event) => {
 });
 
 document.getElementById('year').textContent = String(new Date().getFullYear());
+
+const openBadge = document.getElementById('openBadge');
+const openStatus = document.getElementById('openStatus');
+
+function updateOpenBadge() {
+  if (!openBadge || !openStatus) return;
+
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Guayaquil',
+    weekday: 'short',
+    hour: '2-digit',
+    minute: '2-digit',
+    hourCycle: 'h23',
+  }).formatToParts(new Date());
+
+  const get = (type) => parts.find((part) => part.type === type)?.value;
+  const day = get('weekday');
+  const minutes = (Number(get('hour')) % 24) * 60 + Number(get('minute'));
+  const isWeekday = !['Sat', 'Sun'].includes(day);
+  const isSaturday = day === 'Sat';
+
+  const open =
+    (isWeekday && minutes >= 8 * 60 && minutes < 17 * 60 + 30) ||
+    (isSaturday && minutes >= 8 * 60 && minutes < 13 * 60);
+
+  openBadge.classList.toggle('closed', !open);
+
+  if (open) {
+    openStatus.textContent = `Abierto ahora · cierra ${isSaturday ? '13:00' : '17:30'}`;
+  } else {
+    openStatus.textContent = 'Cerrado ahora · consulta horarios';
+  }
+}
+
+updateOpenBadge();
+setInterval(updateOpenBadge, 60 * 1000);
 
 async function loadProducts() {
   try {
