@@ -303,7 +303,7 @@ const branches = [
     name: 'La Bretaña',
     address: 'Av. Pedro Vicente y La Cocha',
     address2: '0960758920',
-    image: 'ImgSucursales/Bretaña.jpg',
+    image: 'ImgSucursales/Bretana.jpg',
     map: 'https://maps.app.goo.gl/L6wbarswuFd9Bnmw6',
   },
   {
