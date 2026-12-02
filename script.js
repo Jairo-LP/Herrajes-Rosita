@@ -338,7 +338,7 @@ createCarousel({
   slide: (branch, index, total) => `
     <article class="carousel-slide branch-slide">
       <div class="branch-photo">
-        <img src="${escapeHtml(branch.image)}" alt="Foto del establecimiento: ${escapeHtml(branch.name)}" loading="lazy" decoding="async">
+              <img src="${escapeHtml(branch.image)}" alt="Foto del establecimiento: ${escapeHtml(branch.name)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='imgcat/placeholder.jpg'">
         <span class="branch-photo-hint">Foto del establecimiento</span>
         <span class="carousel-counter">${index + 1} / ${total}</span>
       </div>
